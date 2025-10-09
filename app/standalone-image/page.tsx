@@ -1,0 +1,188 @@
+import Image from "next/image";
+
+export default function StandaloneImagePage() {
+  return (
+    <div className="font-sans min-h-screen p-8 sm:p-20">
+      <div className="max-w-6xl mx-auto">
+        <h1 className="text-4xl font-bold mb-8 text-center">Stand-alone Images</h1>
+        
+        <div className="space-y-12">
+          {/* Full-width hero image */}
+          <div className="text-center">
+            <h2 className="text-2xl font-semibold mb-4">Hero Image</h2>
+            <div className="relative w-full h-96 bg-gray-100 rounded-lg overflow-hidden">
+              <Image
+                src="/next.svg"
+                alt="Next.js Hero Image"
+                fill
+                className="object-contain p-8"
+                priority
+              />
+            </div>
+            <p className="text-sm text-gray-600 mt-2">
+              Large hero image showcasing the Next.js logo
+            </p>
+          </div>
+          
+          {/* Image grid */}
+          <div>
+            <h2 className="text-2xl font-semibold mb-6 text-center">Image Gallery</h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+              <div className="bg-white rounded-lg shadow-md overflow-hidden">
+                <div className="aspect-square bg-gray-50 flex items-center justify-center">
+                  <Image
+                    src="/vercel.svg"
+                    alt="Vercel Logo"
+                    width={120}
+                    height={120}
+                    className="opacity-80"
+                  />
+                </div>
+                <div className="p-4">
+                  <h3 className="font-medium">Vercel Logo</h3>
+                  <p className="text-sm text-gray-600">Clean deployment platform</p>
+                </div>
+              </div>
+              
+              <div className="bg-white rounded-lg shadow-md overflow-hidden">
+                <div className="aspect-square bg-gray-50 flex items-center justify-center">
+                  <Image
+                    src="/file.svg"
+                    alt="File Icon"
+                    width={120}
+                    height={120}
+                    className="opacity-80"
+                  />
+                </div>
+                <div className="p-4">
+                  <h3 className="font-medium">File Icon</h3>
+                  <p className="text-sm text-gray-600">Document representation</p>
+                </div>
+              </div>
+              
+              <div className="bg-white rounded-lg shadow-md overflow-hidden">
+                <div className="aspect-square bg-gray-50 flex items-center justify-center">
+                  <Image
+                    src="/globe.svg"
+                    alt="Globe Icon"
+                    width={120}
+                    height={120}
+                    className="opacity-80"
+                  />
+                </div>
+                <div className="p-4">
+                  <h3 className="font-medium">Globe Icon</h3>
+                  <p className="text-sm text-gray-600">Worldwide connectivity</p>
+                </div>
+              </div>
+              
+              <div className="bg-white rounded-lg shadow-md overflow-hidden">
+                <div className="aspect-square bg-gray-50 flex items-center justify-center">
+                  <Image
+                    src="/window.svg"
+                    alt="Window Icon"
+                    width={120}
+                    height={120}
+                    className="opacity-80"
+                  />
+                </div>
+                <div className="p-4">
+                  <h3 className="font-medium">Window Icon</h3>
+                  <p className="text-sm text-gray-600">Application interface</p>
+                </div>
+              </div>
+              
+              <div className="bg-white rounded-lg shadow-md overflow-hidden">
+                <div className="aspect-square bg-gray-50 flex items-center justify-center">
+                  <div className="w-24 h-24 bg-gradient-to-br from-blue-400 to-purple-500 rounded-full"></div>
+                </div>
+                <div className="p-4">
+                  <h3 className="font-medium">Gradient Circle</h3>
+                  <p className="text-sm text-gray-600">CSS-generated shape</p>
+                </div>
+              </div>
+              
+              <div className="bg-white rounded-lg shadow-md overflow-hidden">
+                <div className="aspect-square bg-gray-50 flex items-center justify-center">
+                  <div className="w-24 h-24 bg-gradient-to-br from-green-400 to-blue-500 rounded-lg"></div>
+                </div>
+                <div className="p-4">
+                  <h3 className="font-medium">Gradient Square</h3>
+                  <p className="text-sm text-gray-600">CSS-generated rectangle</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          {/* Large featured image */}
+          <div className="text-center">
+            <h2 className="text-2xl font-semibold mb-4">Featured Image</h2>
+            <div className="relative w-full max-w-2xl mx-auto">
+              <div className="aspect-video bg-gray-100 rounded-lg overflow-hidden">
+                <Image
+                  src="/next.svg"
+                  alt="Next.js Featured Image"
+                  fill
+                  className="object-contain p-8"
+                />
+              </div>
+            </div>
+            <p className="text-sm text-gray-600 mt-2">
+              Large featured image with 16:9 aspect ratio
+            </p>
+          </div>
+          
+          {/* Image carousel placeholder */}
+          <div className="text-center">
+            <h2 className="text-2xl font-semibold mb-4">Image Carousel</h2>
+            <div className="relative w-full max-w-4xl mx-auto">
+              <div className="aspect-video bg-gray-100 rounded-lg overflow-hidden">
+                <div className="flex h-full">
+                  <div className="w-1/3 bg-gray-200 flex items-center justify-center">
+                    <Image
+                      src="/file.svg"
+                      alt="Carousel Image 1"
+                      width={80}
+                      height={80}
+                      className="opacity-60"
+                    />
+                  </div>
+                  <div className="w-1/3 bg-gray-300 flex items-center justify-center">
+                    <Image
+                      src="/globe.svg"
+                      alt="Carousel Image 2"
+                      width={80}
+                      height={80}
+                      className="opacity-60"
+                    />
+                  </div>
+                  <div className="w-1/3 bg-gray-200 flex items-center justify-center">
+                    <Image
+                      src="/window.svg"
+                      alt="Carousel Image 3"
+                      width={80}
+                      height={80}
+                      className="opacity-60"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p className="text-sm text-gray-600 mt-2">
+              Multi-image carousel layout (static example)
+            </p>
+          </div>
+        </div>
+        
+        <div className="mt-12 text-center">
+          <a 
+            href="/" 
+            className="inline-block bg-blue-500 text-white px-6 py-2 rounded hover:bg-blue-600 transition-colors"
+          >
+            ← Back to Home
+          </a>
+        </div>
+      </div>
+    </div>
+  );
+}
