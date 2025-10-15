@@ -12,15 +12,15 @@ export default function StandaloneImagePage() {
             <h2 className="text-2xl font-semibold mb-4">Hero Image</h2>
             <div className="relative w-full h-96 bg-gray-100 rounded-lg overflow-hidden">
               <Image
-                src="/next.svg"
-                alt="Next.js Hero Image"
+                src="/SAAM-1967.6.4_2.jpg"
+                alt="Art Gallery Piece"
                 fill
-                className="object-contain p-8"
+                className="object-cover"
                 priority
               />
             </div>
             <p className="text-sm text-gray-600 mt-2">
-              Large hero image showcasing the Next.js logo
+              Large hero image showcasing an art gallery piece
             </p>
           </div>
           
@@ -63,16 +63,16 @@ export default function StandaloneImagePage() {
               <div className="bg-white rounded-lg shadow-md overflow-hidden">
                 <div className="aspect-square bg-gray-50 flex items-center justify-center">
                   <Image
-                    src="/globe.svg"
-                    alt="Globe Icon"
-                    width={120}
-                    height={120}
-                    className="opacity-80"
+                    src="/SAAM-1967.6.4_2.jpg"
+                    alt="Art Gallery Piece"
+                    width={200}
+                    height={200}
+                    className="object-cover rounded-lg"
                   />
                 </div>
                 <div className="p-4">
-                  <h3 className="font-medium">Globe Icon</h3>
-                  <p className="text-sm text-gray-600">Worldwide connectivity</p>
+                  <h3 className="font-medium">Art Gallery Piece</h3>
+                  <p className="text-sm text-gray-600">Contemporary artwork</p>
                 </div>
               </div>
               
@@ -120,10 +120,10 @@ export default function StandaloneImagePage() {
             <div className="relative w-full max-w-2xl mx-auto">
               <div className="aspect-video bg-gray-100 rounded-lg overflow-hidden">
                 <Image
-                  src="/next.svg"
-                  alt="Next.js Featured Image"
+                  src="/SAAM-1967.6.4_2.jpg"
+                  alt="Featured Art Gallery Piece"
                   fill
-                  className="object-contain p-8"
+                  className="object-cover"
                 />
               </div>
             </div>
