@@ -40,6 +40,14 @@ export default function Home() {
               <h3 className="font-semibold text-lg mb-2">PDF</h3>
               <p className="text-gray-600 text-sm">PDF document viewer with viewing controls and document management</p>
             </a>
+            
+            <a 
+              href="/inter-article-links/article-1" 
+              className="block p-4 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow border border-gray-200 hover:border-blue-300"
+            >
+              <h3 className="font-semibold text-lg mb-2">Testing inter-article links</h3>
+              <p className="text-gray-600 text-sm">Three interconnected pages demonstrating cross-linking functionality</p>
+            </a>
           </div>
         </div>
       </main>
