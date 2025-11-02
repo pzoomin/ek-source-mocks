@@ -48,6 +48,14 @@ export default function Home() {
               <h3 className="font-semibold text-lg mb-2">Testing inter-article links</h3>
               <p className="text-gray-600 text-sm">Three interconnected pages demonstrating cross-linking functionality</p>
             </a>
+            
+            <a 
+              href="/external-links" 
+              className="block p-4 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow border border-gray-200 hover:border-blue-300"
+            >
+              <h3 className="font-semibold text-lg mb-2">External Links</h3>
+              <p className="text-gray-600 text-sm">Page containing links to external sources like example.com</p>
+            </a>
           </div>
         </div>
       </main>
