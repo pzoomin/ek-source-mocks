@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/inter-article-links/article-3',
     '/pdf',
     '/plain-text',
+    '/special-characters',
     '/standalone-image',
     '/text-with-image',
   ]
@@ -23,4 +24,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: route === '' ? 1.0 : 0.8,
   }))
 }
+
 

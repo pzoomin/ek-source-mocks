@@ -64,6 +64,14 @@ export default function Home() {
               <h3 className="font-semibold text-lg mb-2">Internal/Anchor Links</h3>
               <p className="text-gray-600 text-sm">Page demonstrating anchor links for navigation within the same page</p>
             </a>
+            
+            <a 
+              href="/special-characters" 
+              className="block p-4 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow border border-gray-200 hover:border-blue-300"
+            >
+              <h3 className="font-semibold text-lg mb-2">Special Characters & Languages</h3>
+              <p className="text-gray-600 text-sm">Demonstration of special characters, symbols, and text in various international languages</p>
+            </a>
           </div>
         </div>
       </main>
