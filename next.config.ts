@@ -1,7 +1,11 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  images: {
+    formats: ['image/jpeg', 'image/png'], // Disable WebP/AVIF conversion
+    // Or disable optimization entirely:
+    // unoptimized: true,
+  },
 };
 
 export default nextConfig;

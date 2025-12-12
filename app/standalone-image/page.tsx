@@ -132,6 +132,23 @@ export default function StandaloneImagePage() {
             </p>
           </div>
           
+          {/* Plain JPEG without conversion */}
+          <div className="text-center">
+            <h2 className="text-2xl font-semibold mb-4">Plain JPEG (No Conversion)</h2>
+            <div className="relative w-full max-w-2xl mx-auto">
+              <div className="bg-gray-100 rounded-lg overflow-hidden p-4">
+                <img
+                  src="/NPG-NPG_2015_136.jpg"
+                  alt="Plain JPEG image that does not get converted to WebP"
+                  className="max-w-full h-auto rounded-lg mx-auto"
+                />
+              </div>
+            </div>
+            <p className="text-sm text-gray-600 mt-2">
+              This image uses a regular HTML &lt;img&gt; tag, so it remains as JPEG and is not converted to WebP
+            </p>
+          </div>
+          
           {/* Image carousel placeholder */}
           <div className="text-center">
             <h2 className="text-2xl font-semibold mb-4">Image Carousel</h2>
