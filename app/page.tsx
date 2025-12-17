@@ -72,6 +72,14 @@ export default function Home() {
               <h3 className="font-semibold text-lg mb-2">Special Characters & Languages</h3>
               <p className="text-gray-600 text-sm">Demonstration of special characters, symbols, and text in various international languages</p>
             </a>
+
+            <a 
+              href="/formatting-test" 
+              className="block p-4 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow border border-gray-200 hover:border-blue-300"
+            >
+              <h3 className="font-semibold text-lg mb-2">Formatting & Components Test</h3>
+              <p className="text-gray-600 text-sm">Validate headings, media, tables, and code blocks against design specifications</p>
+            </a>
           </div>
         </div>
       </main>
