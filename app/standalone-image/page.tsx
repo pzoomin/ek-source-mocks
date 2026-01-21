@@ -148,6 +148,104 @@ export default function StandaloneImagePage() {
               This image uses a regular HTML &lt;img&gt; tag, so it remains as JPEG and is not converted to WebP
             </p>
           </div>
+
+          {/* Image Format Showcase */}
+          <div>
+            <h2 className="text-2xl font-semibold mb-6 text-center">Supported Image Format Showcase</h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+              <div className="bg-white rounded-lg shadow-md overflow-hidden">
+                <div className="aspect-square bg-gray-50 relative">
+                  <Image
+                    src="/sample.avif"
+                    alt="AVIF format sample"
+                    fill
+                    className="object-contain"
+                    unoptimized
+                  />
+                </div>
+                <div className="p-4">
+                  <h3 className="font-medium">AVIF Format</h3>
+                  <p className="text-sm text-gray-600">Modern format with excellent compression</p>
+                </div>
+              </div>
+
+              <div className="bg-white rounded-lg shadow-md overflow-hidden">
+                <div className="aspect-square bg-gray-50 relative">
+                  <Image
+                    src="/sample.gif"
+                    alt="GIF format sample"
+                    fill
+                    className="object-contain"
+                    unoptimized
+                  />
+                </div>
+                <div className="p-4">
+                  <h3 className="font-medium">GIF Format</h3>
+                  <p className="text-sm text-gray-600">Supports animation and transparency</p>
+                </div>
+              </div>
+
+              <div className="bg-white rounded-lg shadow-md overflow-hidden">
+                <div className="aspect-square bg-gray-50 relative">
+                  <Image
+                    src="/NPG-NPG_2015_136.jpg"
+                    alt="JPEG format sample"
+                    fill
+                    className="object-contain"
+                  />
+                </div>
+                <div className="p-4">
+                  <h3 className="font-medium">JPEG Format</h3>
+                  <p className="text-sm text-gray-600">Standard lossy compression format</p>
+                </div>
+              </div>
+
+              <div className="bg-white rounded-lg shadow-md overflow-hidden">
+                <div className="aspect-square bg-gray-50 relative">
+                  <Image
+                    src="/sample.png"
+                    alt="PNG format sample"
+                    fill
+                    className="object-contain"
+                  />
+                </div>
+                <div className="p-4">
+                  <h3 className="font-medium">PNG Format</h3>
+                  <p className="text-sm text-gray-600">Lossless compression with transparency</p>
+                </div>
+              </div>
+
+              <div className="bg-white rounded-lg shadow-md overflow-hidden">
+                <div className="aspect-square bg-gray-50 relative">
+                  <Image
+                    src="/globe.svg"
+                    alt="SVG format sample"
+                    fill
+                    className="object-contain"
+                  />
+                </div>
+                <div className="p-4">
+                  <h3 className="font-medium">SVG Format</h3>
+                  <p className="text-sm text-gray-600">Vector graphics, infinitely scalable</p>
+                </div>
+              </div>
+
+              <div className="bg-white rounded-lg shadow-md overflow-hidden">
+                <div className="aspect-square bg-gray-50 relative">
+                  <Image
+                    src="/sample.webp"
+                    alt="WebP format sample"
+                    fill
+                    className="object-contain"
+                  />
+                </div>
+                <div className="p-4">
+                  <h3 className="font-medium">WebP Format</h3>
+                  <p className="text-sm text-gray-600">Google format with superior compression</p>
+                </div>
+              </div>
+            </div>
+          </div>
           
           {/* Image carousel placeholder */}
           <div className="text-center">
