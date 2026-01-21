@@ -65,6 +65,19 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
     } else {
       localStorage.setItem("theme", newTheme);
     }
+    
+    // Immediately apply theme change
+    const root = document.documentElement;
+    const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+    const isDark = newTheme === "dark" || (newTheme === "system" && prefersDark);
+    
+    if (isDark) {
+      root.classList.add("dark");
+      setResolvedTheme("dark");
+    } else {
+      root.classList.remove("dark");
+      setResolvedTheme("light");
+    }
   };
 
   return (

@@ -23,8 +23,8 @@ const themeScript = `
   (function() {
     const stored = localStorage.getItem('theme');
     const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-    const isDark = stored === 'dark' || (stored !== 'light' && prefersDark);
-    if (isDark) document.documentElement.classList.add('dark') && localStorage.setItem('theme', 'dark');
+    const isDark = stored === 'dark' || (stored === null && prefersDark);
+    if (isDark) document.documentElement.classList.add('dark');
   })();
 `;
 
