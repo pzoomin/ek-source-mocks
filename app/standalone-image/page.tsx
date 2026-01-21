@@ -289,14 +289,6 @@ export default function StandaloneImagePage() {
           </div>
         </div>
         
-        <div className="mt-12 text-center">
-          <a 
-            href="/" 
-            className="inline-block bg-blue-500 text-white px-6 py-2 rounded hover:bg-blue-600 transition-colors"
-          >
-            ← Back to Home
-          </a>
-        </div>
       </div>
     </div>
   );

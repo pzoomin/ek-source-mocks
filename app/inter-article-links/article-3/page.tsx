@@ -1,10 +1,8 @@
+import Link from "next/link";
+
 export default function Article3() {
   return (
     <div className="font-sans max-w-4xl mx-auto p-5 leading-relaxed text-gray-800 dark:text-gray-200">
-      <div className="mb-5">
-        <a href="/" className="text-green-500 dark:text-green-400 hover:underline">← Back to Home</a>
-      </div>
-      
       <h1 className="text-3xl font-bold text-gray-800 dark:text-gray-100 border-b-4 border-green-500 pb-2 mb-8">
         Article 3: JavaScript Basics
       </h1>
@@ -12,18 +10,18 @@ export default function Article3() {
       <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg mb-5">
         <strong className="block mb-2">Navigate to other articles:</strong>
         <div className="space-x-2">
-          <a 
+          <Link 
             href="/inter-article-links/article-1" 
             className="inline-block px-4 py-2 bg-green-500 text-white rounded hover:bg-green-600 transition-colors"
           >
             Article 1: Web Development Intro
-          </a>
-          <a 
+          </Link>
+          <Link 
             href="/inter-article-links/article-2" 
             className="inline-block px-4 py-2 bg-green-500 text-white rounded hover:bg-green-600 transition-colors"
           >
             Article 2: CSS Fundamentals
-          </a>
+          </Link>
         </div>
       </div>
       
@@ -146,18 +144,18 @@ export default function Article3() {
       <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg">
         <strong className="block mb-2">Continue reading:</strong>
         <div className="space-x-2">
-          <a 
+          <Link 
             href="/inter-article-links/article-2" 
             className="inline-block px-4 py-2 bg-green-500 text-white rounded hover:bg-green-600 transition-colors"
           >
             ← Previous: CSS Fundamentals
-          </a>
-          <a 
+          </Link>
+          <Link 
             href="/inter-article-links/article-1" 
             className="inline-block px-4 py-2 bg-green-500 text-white rounded hover:bg-green-600 transition-colors"
           >
             Back to: Web Development Intro
-          </a>
+          </Link>
         </div>
       </div>
     </div>
