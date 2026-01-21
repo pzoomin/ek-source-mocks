@@ -11,74 +11,74 @@ export default function Home() {
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-2xl">
             <a 
               href="/plain-text" 
-              className="block p-4 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow border border-gray-200 hover:border-blue-300"
+              className="block p-4 bg-white dark:bg-gray-900 rounded-lg shadow-md hover:shadow-lg transition-shadow border border-gray-200 dark:border-gray-700 hover:border-blue-300"
             >
               <h3 className="font-semibold text-lg mb-2">Plain old text/html</h3>
-              <p className="text-gray-600 text-sm">Basic HTML content with text formatting, lists, tables, and code examples</p>
+              <p className="text-gray-600 dark:text-gray-400 text-sm">Basic HTML content with text formatting, lists, tables, and code examples</p>
             </a>
             
             <a 
               href="/text-with-image" 
-              className="block p-4 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow border border-gray-200 hover:border-blue-300"
+              className="block p-4 bg-white dark:bg-gray-900 rounded-lg shadow-md hover:shadow-lg transition-shadow border border-gray-200 dark:border-gray-700 hover:border-blue-300"
             >
               <h3 className="font-semibold text-lg mb-2">Text with embedded image</h3>
-              <p className="text-gray-600 text-sm">Content combining text and images with various layout options</p>
+              <p className="text-gray-600 dark:text-gray-400 text-sm">Content combining text and images with various layout options</p>
             </a>
             
             <a 
               href="/standalone-image" 
-              className="block p-4 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow border border-gray-200 hover:border-blue-300"
+              className="block p-4 bg-white dark:bg-gray-900 rounded-lg shadow-md hover:shadow-lg transition-shadow border border-gray-200 dark:border-gray-700 hover:border-blue-300"
             >
               <h3 className="font-semibold text-lg mb-2">Stand-alone image</h3>
-              <p className="text-gray-600 text-sm">Image galleries, hero images, and visual content showcases</p>
+              <p className="text-gray-600 dark:text-gray-400 text-sm">Image galleries, hero images, and visual content showcases</p>
             </a>
             
             <a 
               href="/pdf" 
-              className="block p-4 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow border border-gray-200 hover:border-blue-300"
+              className="block p-4 bg-white dark:bg-gray-900 rounded-lg shadow-md hover:shadow-lg transition-shadow border border-gray-200 dark:border-gray-700 hover:border-blue-300"
             >
               <h3 className="font-semibold text-lg mb-2">PDF</h3>
-              <p className="text-gray-600 text-sm">PDF document viewer with viewing controls and document management</p>
+              <p className="text-gray-600 dark:text-gray-400 text-sm">PDF document viewer with viewing controls and document management</p>
             </a>
             
             <a 
               href="/inter-article-links/article-1" 
-              className="block p-4 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow border border-gray-200 hover:border-blue-300"
+              className="block p-4 bg-white dark:bg-gray-900 rounded-lg shadow-md hover:shadow-lg transition-shadow border border-gray-200 dark:border-gray-700 hover:border-blue-300"
             >
               <h3 className="font-semibold text-lg mb-2">Testing inter-article links</h3>
-              <p className="text-gray-600 text-sm">Three interconnected pages demonstrating cross-linking functionality</p>
+              <p className="text-gray-600 dark:text-gray-400 text-sm">Three interconnected pages demonstrating cross-linking functionality</p>
             </a>
             
             <a 
               href="/external-links" 
-              className="block p-4 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow border border-gray-200 hover:border-blue-300"
+              className="block p-4 bg-white dark:bg-gray-900 rounded-lg shadow-md hover:shadow-lg transition-shadow border border-gray-200 dark:border-gray-700 hover:border-blue-300"
             >
               <h3 className="font-semibold text-lg mb-2">External Links</h3>
-              <p className="text-gray-600 text-sm">Page containing links to external sources like example.com</p>
+              <p className="text-gray-600 dark:text-gray-400 text-sm">Page containing links to external sources like example.com</p>
             </a>
             
             <a 
               href="/anchor-links" 
-              className="block p-4 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow border border-gray-200 hover:border-blue-300"
+              className="block p-4 bg-white dark:bg-gray-900 rounded-lg shadow-md hover:shadow-lg transition-shadow border border-gray-200 dark:border-gray-700 hover:border-blue-300"
             >
               <h3 className="font-semibold text-lg mb-2">Internal/Anchor Links</h3>
-              <p className="text-gray-600 text-sm">Page demonstrating anchor links for navigation within the same page</p>
+              <p className="text-gray-600 dark:text-gray-400 text-sm">Page demonstrating anchor links for navigation within the same page</p>
             </a>
             
             <a 
               href="/special-characters" 
-              className="block p-4 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow border border-gray-200 hover:border-blue-300"
+              className="block p-4 bg-white dark:bg-gray-900 rounded-lg shadow-md hover:shadow-lg transition-shadow border border-gray-200 dark:border-gray-700 hover:border-blue-300"
             >
               <h3 className="font-semibold text-lg mb-2">Special Characters & Languages</h3>
-              <p className="text-gray-600 text-sm">Demonstration of special characters, symbols, and text in various international languages</p>
+              <p className="text-gray-600 dark:text-gray-400 text-sm">Demonstration of special characters, symbols, and text in various international languages</p>
             </a>
 
             <a 
               href="/formatting-test" 
-              className="block p-4 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow border border-gray-200 hover:border-blue-300"
+              className="block p-4 bg-white dark:bg-gray-900 rounded-lg shadow-md hover:shadow-lg transition-shadow border border-gray-200 dark:border-gray-700 hover:border-blue-300"
             >
               <h3 className="font-semibold text-lg mb-2">Formatting & Components Test</h3>
-              <p className="text-gray-600 text-sm">Validate headings, media, tables, and code blocks against design specifications</p>
+              <p className="text-gray-600 dark:text-gray-400 text-sm">Validate headings, media, tables, and code blocks against design specifications</p>
             </a>
           </div>
         </div>

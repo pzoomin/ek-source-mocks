@@ -4,7 +4,7 @@ export default function ExternalLinksPage() {
       <div className="max-w-4xl mx-auto">
         <h1 className="text-4xl font-bold mb-8">External Links</h1>
         
-        <div className="prose prose-lg max-w-none">
+        <div className="prose prose-lg max-w-none dark:prose-invert">
           <h2>Links to External Sources</h2>
           <p>
             This page contains links to external sources for testing purposes.
@@ -13,44 +13,44 @@ export default function ExternalLinksPage() {
           
           <h3>External Links</h3>
           <div className="space-y-4 mt-6">
-            <div className="p-4 bg-white rounded-lg shadow-md border border-gray-200 hover:border-blue-300 transition-colors">
+            <div className="p-4 bg-white dark:bg-gray-900 rounded-lg shadow-md border border-gray-200 dark:border-gray-700 hover:border-blue-300 transition-colors">
               <a 
                 href="https://example.com" 
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-blue-600 hover:text-blue-800 underline font-semibold text-lg"
+                className="text-blue-600 hover:text-blue-800 dark:text-blue-400 dark:hover:text-blue-300 underline font-semibold text-lg"
               >
                 Example.com
               </a>
-              <p className="text-gray-600 text-sm mt-2">
+              <p className="text-gray-600 dark:text-gray-400 text-sm mt-2">
                 Visit example.com - a domain used for illustrative examples in documentation
               </p>
             </div>
             
-            <div className="p-4 bg-white rounded-lg shadow-md border border-gray-200 hover:border-blue-300 transition-colors">
+            <div className="p-4 bg-white dark:bg-gray-900 rounded-lg shadow-md border border-gray-200 dark:border-gray-700 hover:border-blue-300 transition-colors">
               <a 
                 href="https://example.org" 
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-blue-600 hover:text-blue-800 underline font-semibold text-lg"
+                className="text-blue-600 hover:text-blue-800 dark:text-blue-400 dark:hover:text-blue-300 underline font-semibold text-lg"
               >
                 Example.org
               </a>
-              <p className="text-gray-600 text-sm mt-2">
+              <p className="text-gray-600 dark:text-gray-400 text-sm mt-2">
                 Visit example.com - another domain used for illustrative examples in documentation
               </p>
             </div>
 
-            <div className="p-4 bg-white rounded-lg shadow-md border border-gray-200 hover:border-blue-300 transition-colors">
+            <div className="p-4 bg-white dark:bg-gray-900 rounded-lg shadow-md border border-gray-200 dark:border-gray-700 hover:border-blue-300 transition-colors">
               <a 
                 href="https://example.invalid" 
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-blue-600 hover:text-blue-800 underline font-semibold text-lg"
+                className="text-blue-600 hover:text-blue-800 dark:text-blue-400 dark:hover:text-blue-300 underline font-semibold text-lg"
               >
                 Example.invalid
               </a>
-              <p className="text-gray-600 text-sm mt-2">
+              <p className="text-gray-600 dark:text-gray-400 text-sm mt-2">
                 Invalid links should still be preserved.
               </p>
             </div>

@@ -4,7 +4,7 @@ export default function PlainTextPage() {
       <div className="max-w-4xl mx-auto">
         <h1 className="text-4xl font-bold mb-8">Plain Text/HTML Content</h1>
         
-        <div className="prose prose-lg max-w-none">
+        <div className="prose prose-lg max-w-none dark:prose-invert">
           <h2>Welcome to Plain Text Content</h2>
           <p>
             This is a simple page demonstrating plain text and HTML content. 
@@ -34,7 +34,7 @@ export default function PlainTextPage() {
           </ol>
           
           <h3>Code Block</h3>
-          <pre className="bg-gray-100 p-4 rounded-lg overflow-x-auto">
+          <pre className="bg-gray-100 dark:bg-gray-800 p-4 rounded-lg overflow-x-auto">
             <code>{`function greet(name) {
   return "Hello, " + name + "!";
 }
@@ -43,35 +43,35 @@ console.log(greet("World"));`}</code>
           </pre>
           
           <h3>Table Example</h3>
-          <table className="border-collapse border border-gray-300 w-full">
+          <table className="border-collapse border border-gray-300 dark:border-gray-600 w-full">
             <thead>
-              <tr className="bg-gray-100">
-                <th className="border border-gray-300 p-2 text-left">Name</th>
-                <th className="border border-gray-300 p-2 text-left">Type</th>
-                <th className="border border-gray-300 p-2 text-left">Description</th>
+              <tr className="bg-gray-100 dark:bg-gray-800">
+                <th className="border border-gray-300 dark:border-gray-600 p-2 text-left">Name</th>
+                <th className="border border-gray-300 dark:border-gray-600 p-2 text-left">Type</th>
+                <th className="border border-gray-300 dark:border-gray-600 p-2 text-left">Description</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td className="border border-gray-300 p-2">HTML</td>
-                <td className="border border-gray-300 p-2">Markup</td>
-                <td className="border border-gray-300 p-2">HyperText Markup Language</td>
+                <td className="border border-gray-300 dark:border-gray-600 p-2">HTML</td>
+                <td className="border border-gray-300 dark:border-gray-600 p-2">Markup</td>
+                <td className="border border-gray-300 dark:border-gray-600 p-2">HyperText Markup Language</td>
               </tr>
               <tr>
-                <td className="border border-gray-300 p-2">CSS</td>
-                <td className="border border-gray-300 p-2">Styling</td>
-                <td className="border border-gray-300 p-2">Cascading Style Sheets</td>
+                <td className="border border-gray-300 dark:border-gray-600 p-2">CSS</td>
+                <td className="border border-gray-300 dark:border-gray-600 p-2">Styling</td>
+                <td className="border border-gray-300 dark:border-gray-600 p-2">Cascading Style Sheets</td>
               </tr>
               <tr>
-                <td className="border border-gray-300 p-2">JS</td>
-                <td className="border border-gray-300 p-2">Programming</td>
-                <td className="border border-gray-300 p-2">JavaScript</td>
+                <td className="border border-gray-300 dark:border-gray-600 p-2">JS</td>
+                <td className="border border-gray-300 dark:border-gray-600 p-2">Programming</td>
+                <td className="border border-gray-300 dark:border-gray-600 p-2">JavaScript</td>
               </tr>
             </tbody>
           </table>
           
           <h3>Blockquote</h3>
-          <blockquote className="border-l-4 border-blue-500 pl-4 italic text-gray-600">
+          <blockquote className="border-l-4 border-blue-500 pl-4 italic text-gray-600 dark:text-gray-400">
             "The best way to predict the future is to create it."
             <footer className="text-sm mt-2">— Peter Drucker</footer>
           </blockquote>

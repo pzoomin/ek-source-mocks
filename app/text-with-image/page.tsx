@@ -6,7 +6,7 @@ export default function TextWithImagePage() {
       <div className="max-w-4xl mx-auto">
         <h1 className="text-4xl font-bold mb-8">Text with Embedded Image</h1>
         
-        <div className="prose prose-lg max-w-none">
+        <div className="prose prose-lg max-w-none dark:prose-invert">
           <h2>Combining Text and Images</h2>
           <p>
             This page demonstrates how text content can be enhanced with embedded images. 
@@ -21,7 +21,7 @@ export default function TextWithImagePage() {
                 alt="Next.js Logo"
                 width={200}
                 height={100}
-                className="w-full h-auto"
+                className="w-full h-auto dark:invert"
               />
             </div>
             <div className="sm:w-2/3">
@@ -45,9 +45,9 @@ export default function TextWithImagePage() {
               alt="Vercel Logo"
               width={150}
               height={150}
-              className="mx-auto mb-4"
+              className="mx-auto mb-4 dark:invert"
             />
-            <p className="text-sm text-gray-600 italic">
+            <p className="text-sm text-gray-600 dark:text-gray-400 italic">
               The Vercel logo - a clean, modern design representing deployment and hosting services.
             </p>
           </div>
@@ -66,7 +66,7 @@ export default function TextWithImagePage() {
                 alt="File Icon"
                 width={80}
                 height={80}
-                className="mx-auto mb-2"
+                className="mx-auto mb-2 dark:invert"
               />
               <p className="text-sm">File Icon</p>
             </div>
@@ -76,7 +76,7 @@ export default function TextWithImagePage() {
                 alt="Globe Icon"
                 width={80}
                 height={80}
-                className="mx-auto mb-2"
+                className="mx-auto mb-2 dark:invert"
               />
               <p className="text-sm">Globe Icon</p>
             </div>
@@ -86,14 +86,14 @@ export default function TextWithImagePage() {
                 alt="Window Icon"
                 width={80}
                 height={80}
-                className="mx-auto mb-2"
+                className="mx-auto mb-2 dark:invert"
               />
               <p className="text-sm">Window Icon</p>
             </div>
           </div>
           
           <h3>Text with Background Image</h3>
-          <div className="relative bg-gray-200 p-8 rounded-lg mb-8">
+          <div className="relative bg-gray-200 dark:bg-gray-700 p-8 rounded-lg mb-8">
             <div className="relative z-10">
               <h4 className="text-xl font-semibold mb-4">Overlay Text</h4>
               <p>

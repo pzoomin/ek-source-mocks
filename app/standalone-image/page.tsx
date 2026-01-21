@@ -10,7 +10,7 @@ export default function StandaloneImagePage() {
           {/* Full-width hero image */}
           <div className="text-center">
             <h2 className="text-2xl font-semibold mb-4">Hero Image</h2>
-            <div className="relative w-full h-96 bg-gray-100 rounded-lg overflow-hidden">
+            <div className="relative w-full h-96 bg-gray-100 dark:bg-gray-800 rounded-lg overflow-hidden">
               <Image
                 src="/SAAM-1967.6.4_2.jpg"
                 alt="Art Gallery Piece"
@@ -19,7 +19,7 @@ export default function StandaloneImagePage() {
                 priority
               />
             </div>
-            <p className="text-sm text-gray-600 mt-2">
+            <p className="text-sm text-gray-600 dark:text-gray-400 mt-2">
               Large hero image showcasing an art gallery piece
             </p>
           </div>
@@ -28,40 +28,40 @@ export default function StandaloneImagePage() {
           <div>
             <h2 className="text-2xl font-semibold mb-6 text-center">Image Gallery</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-              <div className="bg-white rounded-lg shadow-md overflow-hidden">
-                <div className="aspect-square bg-gray-50 flex items-center justify-center">
+              <div className="bg-white dark:bg-gray-900 rounded-lg shadow-md overflow-hidden">
+                <div className="aspect-square bg-gray-50 dark:bg-gray-800 flex items-center justify-center">
                   <Image
                     src="/vercel.svg"
                     alt="Vercel Logo"
                     width={120}
                     height={120}
-                    className="opacity-80"
+                    className="opacity-80 dark:invert"
                   />
                 </div>
                 <div className="p-4">
                   <h3 className="font-medium">Vercel Logo</h3>
-                  <p className="text-sm text-gray-600">Clean deployment platform</p>
+                  <p className="text-sm text-gray-600 dark:text-gray-400">Clean deployment platform</p>
                 </div>
               </div>
               
-              <div className="bg-white rounded-lg shadow-md overflow-hidden">
-                <div className="aspect-square bg-gray-50 flex items-center justify-center">
+              <div className="bg-white dark:bg-gray-900 rounded-lg shadow-md overflow-hidden">
+                <div className="aspect-square bg-gray-50 dark:bg-gray-800 flex items-center justify-center">
                   <Image
                     src="/file.svg"
                     alt="File Icon"
                     width={120}
                     height={120}
-                    className="opacity-80"
+                    className="opacity-80 dark:invert"
                   />
                 </div>
                 <div className="p-4">
                   <h3 className="font-medium">File Icon</h3>
-                  <p className="text-sm text-gray-600">Document representation</p>
+                  <p className="text-sm text-gray-600 dark:text-gray-400">Document representation</p>
                 </div>
               </div>
               
-              <div className="bg-white rounded-lg shadow-md overflow-hidden">
-                <div className="aspect-square bg-gray-50 flex items-center justify-center">
+              <div className="bg-white dark:bg-gray-900 rounded-lg shadow-md overflow-hidden">
+                <div className="aspect-square bg-gray-50 dark:bg-gray-800 flex items-center justify-center">
                   <Image
                     src="/SAAM-1967.6.4_2.jpg"
                     alt="Art Gallery Piece"
@@ -72,43 +72,43 @@ export default function StandaloneImagePage() {
                 </div>
                 <div className="p-4">
                   <h3 className="font-medium">Art Gallery Piece</h3>
-                  <p className="text-sm text-gray-600">Contemporary artwork</p>
+                  <p className="text-sm text-gray-600 dark:text-gray-400">Contemporary artwork</p>
                 </div>
               </div>
               
-              <div className="bg-white rounded-lg shadow-md overflow-hidden">
-                <div className="aspect-square bg-gray-50 flex items-center justify-center">
+              <div className="bg-white dark:bg-gray-900 rounded-lg shadow-md overflow-hidden">
+                <div className="aspect-square bg-gray-50 dark:bg-gray-800 flex items-center justify-center">
                   <Image
                     src="/window.svg"
                     alt="Window Icon"
                     width={120}
                     height={120}
-                    className="opacity-80"
+                    className="opacity-80 dark:invert"
                   />
                 </div>
                 <div className="p-4">
                   <h3 className="font-medium">Window Icon</h3>
-                  <p className="text-sm text-gray-600">Application interface</p>
+                  <p className="text-sm text-gray-600 dark:text-gray-400">Application interface</p>
                 </div>
               </div>
               
-              <div className="bg-white rounded-lg shadow-md overflow-hidden">
-                <div className="aspect-square bg-gray-50 flex items-center justify-center">
+              <div className="bg-white dark:bg-gray-900 rounded-lg shadow-md overflow-hidden">
+                <div className="aspect-square bg-gray-50 dark:bg-gray-800 flex items-center justify-center">
                   <div className="w-24 h-24 bg-gradient-to-br from-blue-400 to-purple-500 rounded-full"></div>
                 </div>
                 <div className="p-4">
                   <h3 className="font-medium">Gradient Circle</h3>
-                  <p className="text-sm text-gray-600">CSS-generated shape</p>
+                  <p className="text-sm text-gray-600 dark:text-gray-400">CSS-generated shape</p>
                 </div>
               </div>
               
-              <div className="bg-white rounded-lg shadow-md overflow-hidden">
-                <div className="aspect-square bg-gray-50 flex items-center justify-center">
+              <div className="bg-white dark:bg-gray-900 rounded-lg shadow-md overflow-hidden">
+                <div className="aspect-square bg-gray-50 dark:bg-gray-800 flex items-center justify-center">
                   <div className="w-24 h-24 bg-gradient-to-br from-green-400 to-blue-500 rounded-lg"></div>
                 </div>
                 <div className="p-4">
                   <h3 className="font-medium">Gradient Square</h3>
-                  <p className="text-sm text-gray-600">CSS-generated rectangle</p>
+                  <p className="text-sm text-gray-600 dark:text-gray-400">CSS-generated rectangle</p>
                 </div>
               </div>
             </div>
@@ -118,7 +118,7 @@ export default function StandaloneImagePage() {
           <div className="text-center">
             <h2 className="text-2xl font-semibold mb-4">Featured Image</h2>
             <div className="relative w-full max-w-2xl mx-auto">
-              <div className="aspect-video bg-gray-100 rounded-lg overflow-hidden">
+              <div className="aspect-video bg-gray-100 dark:bg-gray-800 rounded-lg overflow-hidden">
                 <Image
                   src="/SAAM-1967.6.4_2.jpg"
                   alt="Featured Art Gallery Piece"
@@ -127,7 +127,7 @@ export default function StandaloneImagePage() {
                 />
               </div>
             </div>
-            <p className="text-sm text-gray-600 mt-2">
+            <p className="text-sm text-gray-600 dark:text-gray-400 mt-2">
               Large featured image with 16:9 aspect ratio
             </p>
           </div>
@@ -136,7 +136,7 @@ export default function StandaloneImagePage() {
           <div className="text-center">
             <h2 className="text-2xl font-semibold mb-4">Plain JPEG (No Conversion)</h2>
             <div className="relative w-full max-w-2xl mx-auto">
-              <div className="bg-gray-100 rounded-lg overflow-hidden p-4">
+              <div className="bg-gray-100 dark:bg-gray-800 rounded-lg overflow-hidden p-4">
                 <img
                   src="/NPG-NPG_2015_136.jpg"
                   alt="Plain JPEG image that does not get converted to WebP"
@@ -144,7 +144,7 @@ export default function StandaloneImagePage() {
                 />
               </div>
             </div>
-            <p className="text-sm text-gray-600 mt-2">
+            <p className="text-sm text-gray-600 dark:text-gray-400 mt-2">
               This image uses a regular HTML &lt;img&gt; tag, so it remains as JPEG and is not converted to WebP
             </p>
           </div>
@@ -153,8 +153,8 @@ export default function StandaloneImagePage() {
           <div>
             <h2 className="text-2xl font-semibold mb-6 text-center">Supported Image Format Showcase</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-              <div className="bg-white rounded-lg shadow-md overflow-hidden">
-                <div className="aspect-square bg-gray-50 relative">
+              <div className="bg-white dark:bg-gray-900 rounded-lg shadow-md overflow-hidden">
+                <div className="aspect-square bg-gray-50 dark:bg-gray-800 relative">
                   <Image
                     src="/sample.avif"
                     alt="AVIF format sample"
@@ -165,12 +165,12 @@ export default function StandaloneImagePage() {
                 </div>
                 <div className="p-4">
                   <h3 className="font-medium">AVIF Format</h3>
-                  <p className="text-sm text-gray-600">Modern format with excellent compression</p>
+                  <p className="text-sm text-gray-600 dark:text-gray-400">Modern format with excellent compression</p>
                 </div>
               </div>
 
-              <div className="bg-white rounded-lg shadow-md overflow-hidden">
-                <div className="aspect-square bg-gray-50 relative">
+              <div className="bg-white dark:bg-gray-900 rounded-lg shadow-md overflow-hidden">
+                <div className="aspect-square bg-gray-50 dark:bg-gray-800 relative">
                   <Image
                     src="/sample.gif"
                     alt="GIF format sample"
@@ -181,12 +181,12 @@ export default function StandaloneImagePage() {
                 </div>
                 <div className="p-4">
                   <h3 className="font-medium">GIF Format</h3>
-                  <p className="text-sm text-gray-600">Supports animation and transparency</p>
+                  <p className="text-sm text-gray-600 dark:text-gray-400">Supports animation and transparency</p>
                 </div>
               </div>
 
-              <div className="bg-white rounded-lg shadow-md overflow-hidden">
-                <div className="aspect-square bg-gray-50 relative">
+              <div className="bg-white dark:bg-gray-900 rounded-lg shadow-md overflow-hidden">
+                <div className="aspect-square bg-gray-50 dark:bg-gray-800 relative">
                   <Image
                     src="/NPG-NPG_2015_136.jpg"
                     alt="JPEG format sample"
@@ -196,12 +196,12 @@ export default function StandaloneImagePage() {
                 </div>
                 <div className="p-4">
                   <h3 className="font-medium">JPEG Format</h3>
-                  <p className="text-sm text-gray-600">Standard lossy compression format</p>
+                  <p className="text-sm text-gray-600 dark:text-gray-400">Standard lossy compression format</p>
                 </div>
               </div>
 
-              <div className="bg-white rounded-lg shadow-md overflow-hidden">
-                <div className="aspect-square bg-gray-50 relative">
+              <div className="bg-white dark:bg-gray-900 rounded-lg shadow-md overflow-hidden">
+                <div className="aspect-square bg-gray-50 dark:bg-gray-800 relative">
                   <Image
                     src="/sample.png"
                     alt="PNG format sample"
@@ -211,27 +211,27 @@ export default function StandaloneImagePage() {
                 </div>
                 <div className="p-4">
                   <h3 className="font-medium">PNG Format</h3>
-                  <p className="text-sm text-gray-600">Lossless compression with transparency</p>
+                  <p className="text-sm text-gray-600 dark:text-gray-400">Lossless compression with transparency</p>
                 </div>
               </div>
 
-              <div className="bg-white rounded-lg shadow-md overflow-hidden">
-                <div className="aspect-square bg-gray-50 relative">
+              <div className="bg-white dark:bg-gray-900 rounded-lg shadow-md overflow-hidden">
+                <div className="aspect-square bg-gray-50 dark:bg-gray-800 relative">
                   <Image
                     src="/globe.svg"
                     alt="SVG format sample"
                     fill
-                    className="object-contain"
+                    className="object-contain dark:invert"
                   />
                 </div>
                 <div className="p-4">
                   <h3 className="font-medium">SVG Format</h3>
-                  <p className="text-sm text-gray-600">Vector graphics, infinitely scalable</p>
+                  <p className="text-sm text-gray-600 dark:text-gray-400">Vector graphics, infinitely scalable</p>
                 </div>
               </div>
 
-              <div className="bg-white rounded-lg shadow-md overflow-hidden">
-                <div className="aspect-square bg-gray-50 relative">
+              <div className="bg-white dark:bg-gray-900 rounded-lg shadow-md overflow-hidden">
+                <div className="aspect-square bg-gray-50 dark:bg-gray-800 relative">
                   <Image
                     src="/sample.webp"
                     alt="WebP format sample"
@@ -241,7 +241,7 @@ export default function StandaloneImagePage() {
                 </div>
                 <div className="p-4">
                   <h3 className="font-medium">WebP Format</h3>
-                  <p className="text-sm text-gray-600">Google format with superior compression</p>
+                  <p className="text-sm text-gray-600 dark:text-gray-400">Google format with superior compression</p>
                 </div>
               </div>
             </div>
@@ -251,39 +251,39 @@ export default function StandaloneImagePage() {
           <div className="text-center">
             <h2 className="text-2xl font-semibold mb-4">Image Carousel</h2>
             <div className="relative w-full max-w-4xl mx-auto">
-              <div className="aspect-video bg-gray-100 rounded-lg overflow-hidden">
+              <div className="aspect-video bg-gray-100 dark:bg-gray-800 rounded-lg overflow-hidden">
                 <div className="flex h-full">
-                  <div className="w-1/3 bg-gray-200 flex items-center justify-center">
+                  <div className="w-1/3 bg-gray-200 dark:bg-gray-700 flex items-center justify-center">
                     <Image
                       src="/file.svg"
                       alt="Carousel Image 1"
                       width={80}
                       height={80}
-                      className="opacity-60"
+                      className="opacity-60 dark:invert"
                     />
                   </div>
-                  <div className="w-1/3 bg-gray-300 flex items-center justify-center">
+                  <div className="w-1/3 bg-gray-300 dark:bg-gray-600 flex items-center justify-center">
                     <Image
                       src="/globe.svg"
                       alt="Carousel Image 2"
                       width={80}
                       height={80}
-                      className="opacity-60"
+                      className="opacity-60 dark:invert"
                     />
                   </div>
-                  <div className="w-1/3 bg-gray-200 flex items-center justify-center">
+                  <div className="w-1/3 bg-gray-200 dark:bg-gray-700 flex items-center justify-center">
                     <Image
                       src="/window.svg"
                       alt="Carousel Image 3"
                       width={80}
                       height={80}
-                      className="opacity-60"
+                      className="opacity-60 dark:invert"
                     />
                   </div>
                 </div>
               </div>
             </div>
-            <p className="text-sm text-gray-600 mt-2">
+            <p className="text-sm text-gray-600 dark:text-gray-400 mt-2">
               Multi-image carousel layout (static example)
             </p>
           </div>

@@ -4,15 +4,15 @@ export default function SpecialCharactersPage() {
       <div className="max-w-4xl mx-auto">
         <h1 className="text-4xl font-bold mb-8">Special Characters & International Languages</h1>
         
-        <div className="prose prose-lg max-w-none">
-          <p className="text-gray-600 mb-8">
+        <div className="prose prose-lg max-w-none dark:prose-invert">
+          <p className="text-gray-600 dark:text-gray-400 mb-8">
             This page demonstrates the rendering of special characters, symbols, and text in various languages.
           </p>
           
           <section className="mb-12">
             <h2 className="text-2xl font-semibold mb-4">Special Characters & Symbols</h2>
             
-            <div className="bg-gray-50 p-6 rounded-lg mb-4">
+            <div className="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg mb-4">
               <h3 className="text-xl font-semibold mb-3">Punctuation & Typography</h3>
               <p className="text-lg leading-relaxed">
                 Quotation marks: "double" and 'single' and «French» and „German" and 「Japanese」<br/>
@@ -23,7 +23,7 @@ export default function SpecialCharactersPage() {
               </p>
             </div>
 
-            <div className="bg-gray-50 p-6 rounded-lg mb-4">
+            <div className="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg mb-4">
               <h3 className="text-xl font-semibold mb-3">Mathematical Symbols</h3>
               <p className="text-lg leading-relaxed">
                 Operators: + − × ÷ ± ∓ = ≠ ≈ ≤ ≥ <br/>
@@ -34,14 +34,14 @@ export default function SpecialCharactersPage() {
               </p>
             </div>
 
-            <div className="bg-gray-50 p-6 rounded-lg mb-4">
+            <div className="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg mb-4">
               <h3 className="text-xl font-semibold mb-3">Currency Symbols</h3>
               <p className="text-lg leading-relaxed">
                 $ USD • € EUR • £ GBP • ¥ JPY • ₹ INR • ₽ RUB • ₩ KRW • ₪ ILS • ₦ NGN • ₨ PKR • ₫ VND • ₭ LAK • ₮ MNT • ₱ PHP • ₲ PYG • ₴ UAH • ₵ GHS • ₸ KZT • ₺ TRY • ₼ AZN • ₽ RUB • ₾ GEL • ₿ BTC
               </p>
             </div>
 
-            <div className="bg-gray-50 p-6 rounded-lg mb-4">
+            <div className="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg mb-4">
               <h3 className="text-xl font-semibold mb-3">Other Special Characters</h3>
               <p className="text-lg leading-relaxed">
                 Copyright: © ® ™ ℠<br/>
@@ -58,7 +58,7 @@ export default function SpecialCharactersPage() {
           <section className="mb-12">
             <h2 className="text-2xl font-semibold mb-4">European Languages with Accents</h2>
             
-            <div className="bg-gray-50 p-6 rounded-lg mb-4">
+            <div className="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg mb-4">
               <h3 className="text-xl font-semibold mb-3">French</h3>
               <p className="text-lg leading-relaxed">
                 À à, Â â, Æ æ, Ç ç, È è, É é, Ê ê, Ë ë, Î î, Ï ï, Ô ô, Œ œ, Ù ù, Û û, Ü ü, Ý ý, Ÿ ÿ<br/>
@@ -66,7 +66,7 @@ export default function SpecialCharactersPage() {
               </p>
             </div>
 
-            <div className="bg-gray-50 p-6 rounded-lg mb-4">
+            <div className="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg mb-4">
               <h3 className="text-xl font-semibold mb-3">Spanish</h3>
               <p className="text-lg leading-relaxed">
                 Á á, É é, Í í, Ñ ñ, Ó ó, Ú ú, Ü ü<br/>
@@ -74,7 +74,7 @@ export default function SpecialCharactersPage() {
               </p>
             </div>
 
-            <div className="bg-gray-50 p-6 rounded-lg mb-4">
+            <div className="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg mb-4">
               <h3 className="text-xl font-semibold mb-3">German</h3>
               <p className="text-lg leading-relaxed">
                 Ä ä, Ö ö, Ü ü, ß<br/>
@@ -82,7 +82,7 @@ export default function SpecialCharactersPage() {
               </p>
             </div>
 
-            <div className="bg-gray-50 p-6 rounded-lg mb-4">
+            <div className="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg mb-4">
               <h3 className="text-xl font-semibold mb-3">Portuguese</h3>
               <p className="text-lg leading-relaxed">
                 Á á, Â â, Ã ã, À à, Ç ç, É é, Ê ê, Í í, Ó ó, Ô ô, Õ õ, Ú ú<br/>
@@ -90,7 +90,7 @@ export default function SpecialCharactersPage() {
               </p>
             </div>
 
-            <div className="bg-gray-50 p-6 rounded-lg mb-4">
+            <div className="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg mb-4">
               <h3 className="text-xl font-semibold mb-3">Italian</h3>
               <p className="text-lg leading-relaxed">
                 À à, È è, É é, Ì ì, Î î, Ò ò, Ó ó, Ù ù<br/>
@@ -98,7 +98,7 @@ export default function SpecialCharactersPage() {
               </p>
             </div>
 
-            <div className="bg-gray-50 p-6 rounded-lg mb-4">
+            <div className="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg mb-4">
               <h3 className="text-xl font-semibold mb-3">Scandinavian Languages</h3>
               <p className="text-lg leading-relaxed">
                 Danish/Norwegian: Æ æ, Ø ø, Å å<br/>
@@ -107,7 +107,7 @@ export default function SpecialCharactersPage() {
               </p>
             </div>
 
-            <div className="bg-gray-50 p-6 rounded-lg mb-4">
+            <div className="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg mb-4">
               <h3 className="text-xl font-semibold mb-3">Czech & Slovak</h3>
               <p className="text-lg leading-relaxed">
                 Á á, Č č, Ď ď, É é, Ě ě, Í í, Ň ň, Ó ó, Ř ř, Š š, Ť ť, Ú ú, Ů ů, Ý ý, Ž ž<br/>
@@ -115,7 +115,7 @@ export default function SpecialCharactersPage() {
               </p>
             </div>
 
-            <div className="bg-gray-50 p-6 rounded-lg mb-4">
+            <div className="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg mb-4">
               <h3 className="text-xl font-semibold mb-3">Polish</h3>
               <p className="text-lg leading-relaxed">
                 Ą ą, Ć ć, Ę ę, Ł ł, Ń ń, Ó ó, Ś ś, Ź ź, Ż ż<br/>
@@ -127,7 +127,7 @@ export default function SpecialCharactersPage() {
           <section className="mb-12">
             <h2 className="text-2xl font-semibold mb-4">Non-Latin Scripts</h2>
             
-            <div className="bg-gray-50 p-6 rounded-lg mb-4">
+            <div className="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg mb-4">
               <h3 className="text-xl font-semibold mb-3">Chinese (Simplified)</h3>
               <p className="text-lg leading-relaxed" style={{ fontFamily: 'sans-serif' }}>
                 你好，世界！这是中文简体字。我喜欢学习编程和语言。<br/>
@@ -135,7 +135,7 @@ export default function SpecialCharactersPage() {
               </p>
             </div>
 
-            <div className="bg-gray-50 p-6 rounded-lg mb-4">
+            <div className="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg mb-4">
               <h3 className="text-xl font-semibold mb-3">Chinese (Traditional)</h3>
               <p className="text-lg leading-relaxed" style={{ fontFamily: 'sans-serif' }}>
                 你好，世界！這是繁體中文。我喜歡學習程式設計和語言。<br/>
@@ -143,7 +143,7 @@ export default function SpecialCharactersPage() {
               </p>
             </div>
 
-            <div className="bg-gray-50 p-6 rounded-lg mb-4">
+            <div className="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg mb-4">
               <h3 className="text-xl font-semibold mb-3">Japanese</h3>
               <p className="text-lg leading-relaxed" style={{ fontFamily: 'sans-serif' }}>
                 こんにちは、世界！これは日本語です。ひらがな、カタカナ、漢字を表示しています。<br/>
@@ -154,7 +154,7 @@ export default function SpecialCharactersPage() {
               </p>
             </div>
 
-            <div className="bg-gray-50 p-6 rounded-lg mb-4">
+            <div className="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg mb-4">
               <h3 className="text-xl font-semibold mb-3">Korean</h3>
               <p className="text-lg leading-relaxed" style={{ fontFamily: 'sans-serif' }}>
                 안녕하세요, 세계! 이것은 한국어입니다. 한글은 아름다운 문자입니다.<br/>
@@ -162,7 +162,7 @@ export default function SpecialCharactersPage() {
               </p>
             </div>
 
-            <div className="bg-gray-50 p-6 rounded-lg mb-4">
+            <div className="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg mb-4">
               <h3 className="text-xl font-semibold mb-3">Arabic</h3>
               <p className="text-lg leading-relaxed" dir="rtl" style={{ fontFamily: 'sans-serif', textAlign: 'right' }}>
                 مرحبا بالعالم! هذه هي اللغة العربية. أهلاً وسهلاً.<br/>
@@ -170,7 +170,7 @@ export default function SpecialCharactersPage() {
               </p>
             </div>
 
-            <div className="bg-gray-50 p-6 rounded-lg mb-4">
+            <div className="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg mb-4">
               <h3 className="text-xl font-semibold mb-3">Hebrew</h3>
               <p className="text-lg leading-relaxed" dir="rtl" style={{ fontFamily: 'sans-serif', textAlign: 'right' }}>
                 שלום עולם! זו עברית. בוקר טוב.<br/>
@@ -178,7 +178,7 @@ export default function SpecialCharactersPage() {
               </p>
             </div>
 
-            <div className="bg-gray-50 p-6 rounded-lg mb-4">
+            <div className="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg mb-4">
               <h3 className="text-xl font-semibold mb-3">Russian (Cyrillic)</h3>
               <p className="text-lg leading-relaxed">
                 Привет, мир! Это русский язык. Кириллица используется во многих языках.<br/>
@@ -188,7 +188,7 @@ export default function SpecialCharactersPage() {
               </p>
             </div>
 
-            <div className="bg-gray-50 p-6 rounded-lg mb-4">
+            <div className="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg mb-4">
               <h3 className="text-xl font-semibold mb-3">Greek</h3>
               <p className="text-lg leading-relaxed">
                 Γεια σας, κόσμε! Αυτή είναι η ελληνική γλώσσα.<br/>
@@ -198,7 +198,7 @@ export default function SpecialCharactersPage() {
               </p>
             </div>
 
-            <div className="bg-gray-50 p-6 rounded-lg mb-4">
+            <div className="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg mb-4">
               <h3 className="text-xl font-semibold mb-3">Hindi (Devanagari)</h3>
               <p className="text-lg leading-relaxed" style={{ fontFamily: 'sans-serif' }}>
                 नमस्ते दुनिया! यह हिंदी है।<br/>
@@ -206,7 +206,7 @@ export default function SpecialCharactersPage() {
               </p>
             </div>
 
-            <div className="bg-gray-50 p-6 rounded-lg mb-4">
+            <div className="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg mb-4">
               <h3 className="text-xl font-semibold mb-3">Thai</h3>
               <p className="text-lg leading-relaxed" style={{ fontFamily: 'sans-serif' }}>
                 สวัสดีชาวโลก! นี่คือภาษาไทย<br/>
@@ -214,7 +214,7 @@ export default function SpecialCharactersPage() {
               </p>
             </div>
 
-            <div className="bg-gray-50 p-6 rounded-lg mb-4">
+            <div className="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg mb-4">
               <h3 className="text-xl font-semibold mb-3">Vietnamese</h3>
               <p className="text-lg leading-relaxed">
                 Chào thế giới! Đây là tiếng Việt. Tiếng Việt có nhiều dấu thanh: à á ả ã ạ, è é ẻ ẽ ẹ, ì í ỉ ĩ ị, ò ó ỏ õ ọ, ù ú ủ ũ ụ, ỳ ý ỷ ỹ ỵ.<br/>
@@ -226,14 +226,14 @@ export default function SpecialCharactersPage() {
           <section className="mb-12">
             <h2 className="text-2xl font-semibold mb-4">Emojis & Unicode</h2>
             
-            <div className="bg-gray-50 p-6 rounded-lg mb-4">
+            <div className="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg mb-4">
               <h3 className="text-xl font-semibold mb-3">Common Emojis</h3>
               <p className="text-2xl leading-relaxed">
                 😀 😃 😄 😁 😆 😅 😂 🤣 😊 😇 🙂 🙃 😉 😌 😍 🥰 😘 😗 😙 😚 😋 😛 😝 😜 🤪 🤨 🧐 🤓 😎 🤩 🥳 😏 😒 😞 😔 😟 😕 🙁 ☹️ 😣 😖 😫 😩 🥺 😢 😭 😤 😠 😡 🤬 🤯 😳 🥵 🥶 😱 😨 😰 😥 😓 🤗 🤔 🤭 🤫 🤥 😶 😐 😑 😬 🙄 😯 😦 😧 😮 😲 🥱 😴 🤤 😪 😵 🤐 🥴 🤢 🤮 🤧 😷 🤒 🤕 🤑 🤠 😈 👿 👹 👺 🤡 💩 👻 💀 ☠️ 👽 👾 🤖 🎃 😺 😸 😹 😻 😼 😽 🙀 😿 😾
               </p>
             </div>
 
-            <div className="bg-gray-50 p-6 rounded-lg mb-4">
+            <div className="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg mb-4">
               <h3 className="text-xl font-semibold mb-3">Flags & Symbols</h3>
               <p className="text-2xl leading-relaxed">
                 🚩 🏳️ 🏴 🏁 🏳️‍🌈 🏳️‍⚧️ 🇺🇸 🇬🇧 🇨🇦 🇫🇷 🇩🇪 🇯🇵 🇨🇳 🇰🇷 🇮🇳 🇧🇷 🇷🇺 🇪🇸 🇮🇹 🇦🇺 🇲🇽
@@ -244,7 +244,7 @@ export default function SpecialCharactersPage() {
           <section className="mb-12">
             <h2 className="text-2xl font-semibold mb-4">Mixed Content Examples</h2>
             
-            <div className="bg-gray-50 p-6 rounded-lg mb-4">
+            <div className="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg mb-4">
               <h3 className="text-xl font-semibold mb-3">Multilingual Sentence</h3>
               <p className="text-lg leading-relaxed">
                 Hello (English) • Bonjour (French) • Hola (Spanish) • Guten Tag (German) • Ciao (Italian) • 
@@ -253,7 +253,7 @@ export default function SpecialCharactersPage() {
               </p>
             </div>
 
-            <div className="bg-gray-50 p-6 rounded-lg mb-4">
+            <div className="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg mb-4">
               <h3 className="text-xl font-semibold mb-3">Numbers in Different Formats</h3>
               <p className="text-lg leading-relaxed">
                 Western: 1,234,567.89<br/>
