@@ -1,15 +1,15 @@
 export default function Article3() {
   return (
-    <div className="font-sans max-w-4xl mx-auto p-5 leading-relaxed text-gray-800">
+    <div className="font-sans max-w-4xl mx-auto p-5 leading-relaxed text-gray-800 dark:text-gray-200">
       <div className="mb-5">
-        <a href="/" className="text-green-500 hover:underline">← Back to Home</a>
+        <a href="/" className="text-green-500 dark:text-green-400 hover:underline">← Back to Home</a>
       </div>
       
-      <h1 className="text-3xl font-bold text-gray-800 border-b-4 border-green-500 pb-2 mb-8">
+      <h1 className="text-3xl font-bold text-gray-800 dark:text-gray-100 border-b-4 border-green-500 pb-2 mb-8">
         Article 3: JavaScript Basics
       </h1>
       
-      <div className="bg-gray-50 p-4 rounded-lg mb-5">
+      <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg mb-5">
         <strong className="block mb-2">Navigate to other articles:</strong>
         <div className="space-x-2">
           <a 
@@ -27,19 +27,19 @@ export default function Article3() {
         </div>
       </div>
       
-      <h2 className="text-2xl font-semibold text-gray-700 mt-8 mb-4">What is JavaScript?</h2>
+      <h2 className="text-2xl font-semibold text-gray-700 dark:text-gray-300 mt-8 mb-4">What is JavaScript?</h2>
       <p className="mb-4">
         JavaScript is a high-level, interpreted programming language that is one of the core technologies of the World Wide Web. It enables interactive web pages and is an essential part of web applications.
       </p>
       
-      <div className="bg-yellow-50 border-l-4 border-yellow-400 p-4 my-4">
+      <div className="bg-yellow-50 dark:bg-yellow-900/30 border-l-4 border-yellow-400 p-4 my-4">
         <strong>Note:</strong> Despite its name, JavaScript is not related to Java. The name was chosen for marketing reasons when JavaScript was first released.
       </div>
       
-      <h2 className="text-2xl font-semibold text-gray-700 mt-8 mb-4">JavaScript Variables</h2>
+      <h2 className="text-2xl font-semibold text-gray-700 dark:text-gray-300 mt-8 mb-4">JavaScript Variables</h2>
       <p className="mb-4">Variables in JavaScript can be declared using three keywords:</p>
       
-      <div className="bg-gray-100 border border-gray-300 rounded p-4 my-4 font-mono text-sm">
+      <div className="bg-gray-100 dark:bg-gray-800 border border-gray-300 dark:border-gray-600 rounded p-4 my-4 font-mono text-sm">
         // Using var (function-scoped, can be redeclared)
         <br />
         var name = &quot;John&quot;;
@@ -55,7 +55,7 @@ export default function Article3() {
         const PI = 3.14159;
       </div>
       
-      <h2 className="text-2xl font-semibold text-gray-700 mt-8 mb-4">Data Types</h2>
+      <h2 className="text-2xl font-semibold text-gray-700 dark:text-gray-300 mt-8 mb-4">Data Types</h2>
       <p className="mb-4">JavaScript has several primitive data types:</p>
       
       <ul className="mb-6 space-y-2">
@@ -67,10 +67,10 @@ export default function Article3() {
         <li><strong>Symbol:</strong> Unique identifier (ES6+)</li>
       </ul>
       
-      <h2 className="text-2xl font-semibold text-gray-700 mt-8 mb-4">Functions</h2>
+      <h2 className="text-2xl font-semibold text-gray-700 dark:text-gray-300 mt-8 mb-4">Functions</h2>
       <p className="mb-4">Functions are reusable blocks of code. Here are different ways to create functions:</p>
       
-      <div className="bg-gray-100 border border-gray-300 rounded p-4 my-4 font-mono text-sm">
+      <div className="bg-gray-100 dark:bg-gray-800 border border-gray-300 dark:border-gray-600 rounded p-4 my-4 font-mono text-sm">
         // Function declaration
         <br />
         function greet(name) {'{'}
@@ -94,10 +94,10 @@ export default function Article3() {
         const greetShort = name =&gt; `Hello, ${'{'}name{'}'}!`;
       </div>
       
-      <h2 className="text-2xl font-semibold text-gray-700 mt-8 mb-4">DOM Manipulation</h2>
+      <h2 className="text-2xl font-semibold text-gray-700 dark:text-gray-300 mt-8 mb-4">DOM Manipulation</h2>
       <p className="mb-4">JavaScript can interact with HTML elements through the Document Object Model (DOM):</p>
       
-      <div className="bg-gray-100 border border-gray-300 rounded p-4 my-4 font-mono text-sm">
+      <div className="bg-gray-100 dark:bg-gray-800 border border-gray-300 dark:border-gray-600 rounded p-4 my-4 font-mono text-sm">
         // Select elements
         <br />
         const element = document.getElementById(&apos;myId&apos;);
@@ -121,7 +121,7 @@ export default function Article3() {
         {'}'});
       </div>
       
-      <h2 className="text-2xl font-semibold text-gray-700 mt-8 mb-4">Modern JavaScript Features</h2>
+      <h2 className="text-2xl font-semibold text-gray-700 dark:text-gray-300 mt-8 mb-4">Modern JavaScript Features</h2>
       <p className="mb-4">ES6+ introduced many useful features:</p>
       
       <ul className="mb-6 space-y-2">
@@ -132,7 +132,7 @@ export default function Article3() {
         <li><strong>Modules:</strong> Organize code into reusable pieces</li>
       </ul>
       
-      <h2 className="text-2xl font-semibold text-gray-700 mt-8 mb-4">Best Practices</h2>
+      <h2 className="text-2xl font-semibold text-gray-700 dark:text-gray-300 mt-8 mb-4">Best Practices</h2>
       <p className="mb-4">When writing JavaScript, follow these guidelines:</p>
       
       <ol className="mb-6 space-y-2">
@@ -143,7 +143,7 @@ export default function Article3() {
         <li>Write clean, readable code</li>
       </ol>
       
-      <div className="bg-gray-50 p-4 rounded-lg">
+      <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg">
         <strong className="block mb-2">Continue reading:</strong>
         <div className="space-x-2">
           <a 

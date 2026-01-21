@@ -1,15 +1,15 @@
 export default function Article1() {
   return (
-    <div className="font-sans max-w-4xl mx-auto p-5 leading-relaxed text-gray-800">
+    <div className="font-sans max-w-4xl mx-auto p-5 leading-relaxed text-gray-800 dark:text-gray-200">
       <div className="mb-5">
-        <a href="/" className="text-blue-500 hover:underline">← Back to Home</a>
+        <a href="/" className="text-blue-500 dark:text-blue-400 hover:underline">← Back to Home</a>
       </div>
       
-      <h1 className="text-3xl font-bold text-gray-800 border-b-4 border-blue-500 pb-2 mb-8">
+      <h1 className="text-3xl font-bold text-gray-800 dark:text-gray-100 border-b-4 border-blue-500 pb-2 mb-8">
         Article 1: Introduction to Web Development
       </h1>
       
-      <div className="bg-gray-50 p-4 rounded-lg mb-5">
+      <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg mb-5">
         <strong className="block mb-2">Navigate to other articles:</strong>
         <div className="space-x-2">
           <a 
@@ -27,7 +27,7 @@ export default function Article1() {
         </div>
       </div>
       
-      <h2 className="text-2xl font-semibold text-gray-700 mt-8 mb-4">What is Web Development?</h2>
+      <h2 className="text-2xl font-semibold text-gray-700 dark:text-gray-300 mt-8 mb-4">What is Web Development?</h2>
       <p className="mb-4">
         Web development is the process of building and maintaining websites. It encompasses everything from creating simple static pages to complex web applications. Web development can be divided into two main categories:
       </p>
@@ -41,7 +41,7 @@ export default function Article1() {
         </li>
       </ul>
       
-      <h2 className="text-2xl font-semibold text-gray-700 mt-8 mb-4">Essential Technologies</h2>
+      <h2 className="text-2xl font-semibold text-gray-700 dark:text-gray-300 mt-8 mb-4">Essential Technologies</h2>
       <p className="mb-4">Every web developer should be familiar with these core technologies:</p>
       
       <ol className="mb-6 space-y-2">
@@ -56,7 +56,7 @@ export default function Article1() {
         </li>
       </ol>
       
-      <h2 className="text-2xl font-semibold text-gray-700 mt-8 mb-4">Getting Started</h2>
+      <h2 className="text-2xl font-semibold text-gray-700 dark:text-gray-300 mt-8 mb-4">Getting Started</h2>
       <p className="mb-4">
         If you&apos;re new to web development, start by learning HTML basics. Once you understand how to structure content, move on to CSS to learn how to style your pages. Finally, add interactivity with JavaScript.
       </p>
@@ -65,7 +65,7 @@ export default function Article1() {
         Remember, web development is a constantly evolving field. New frameworks, libraries, and tools are released regularly, so continuous learning is essential for success.
       </p>
       
-      <div className="bg-gray-50 p-4 rounded-lg">
+      <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg">
         <strong className="block mb-2">Continue reading:</strong>
         <a 
           href="/inter-article-links/article-2" 
