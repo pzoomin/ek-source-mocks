@@ -230,14 +230,6 @@ export default function AnchorLinksPage() {
           
           <div id="navigation-menu" className="scroll-mt-20"></div>
           
-          <div className="mt-12 pt-8 border-t border-gray-300 dark:border-gray-600">
-            <a 
-              href="/" 
-              className="inline-block bg-blue-500 text-white px-6 py-2 rounded hover:bg-blue-600 transition-colors"
-            >
-              ← Back to Home
-            </a>
-          </div>
         </div>
       </div>
     </div>
