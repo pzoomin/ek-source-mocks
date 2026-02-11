@@ -82,6 +82,14 @@ export default function Home() {
               <h3 className="font-semibold text-lg mb-2">Formatting & Components Test</h3>
               <p className="text-gray-600 dark:text-gray-400 text-sm">Validate headings, media, tables, and code blocks against design specifications</p>
             </Link>
+
+            <Link 
+              href="/dynamic-content" 
+              className="block p-4 bg-white dark:bg-gray-900 rounded-lg shadow-md hover:shadow-lg transition-shadow border border-gray-200 dark:border-gray-700 hover:border-blue-300"
+            >
+              <h3 className="font-semibold text-lg mb-2">Dynamic content</h3>
+              <p className="text-gray-600 dark:text-gray-400 text-sm">Content that changes on every load—new title, paragraphs, list, and stats each time</p>
+            </Link>
           </div>
         </div>
       </main>

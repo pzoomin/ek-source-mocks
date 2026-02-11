@@ -15,6 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/special-characters',
     '/standalone-image',
     '/text-with-image',
+    '/dynamic-content',
   ]
 
   return routes.map((route) => ({
