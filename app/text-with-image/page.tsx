@@ -109,7 +109,7 @@ export default function TextWithImagePage() {
             <li><strong>Alt text:</strong> Always provide meaningful alt text for accessibility</li>
             <li><strong>Responsive sizing:</strong> Use responsive images that work on all devices</li>
             <li><strong>Loading optimization:</strong> Consider lazy loading for images below the fold</li>
-            <li><strong>File formats:</strong> Use appropriate formats (WebP, AVIF for modern browsers)</li>
+            <li><strong>File formats:</strong> Use supported formats: PNG or JPEG/JPG for images, PDF for documents</li>
             <li><strong>Compression:</strong> Optimize images for web delivery</li>
           </ul>
           
