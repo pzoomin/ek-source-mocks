@@ -149,102 +149,116 @@ export default function StandaloneImagePage() {
             </p>
           </div>
 
-          {/* Image Format Showcase */}
+          {/* Supported Content Types */}
           <div>
-            <h2 className="text-2xl font-semibold mb-6 text-center">Supported Image Format Showcase</h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-              <div className="bg-white dark:bg-gray-900 rounded-lg shadow-md overflow-hidden">
-                <div className="aspect-square bg-gray-50 dark:bg-gray-800 relative">
-                  <Image
-                    src="/sample.avif"
-                    alt="AVIF format sample"
-                    fill
-                    className="object-contain"
-                    unoptimized
-                  />
-                </div>
-                <div className="p-4">
-                  <h3 className="font-medium">AVIF Format</h3>
-                  <p className="text-sm text-gray-600 dark:text-gray-400">Modern format with excellent compression</p>
-                </div>
+            <h2 className="text-2xl font-semibold mb-4">Supported Content Types</h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+              <div>
+                <h3 className="text-lg font-medium mb-3">Supported</h3>
+                <ul className="space-y-2">
+                  <li className="flex items-center gap-2">
+                    <span className="text-green-600 font-bold">✓</span>
+                    <code>image/png</code>
+                  </li>
+                  <li className="flex items-center gap-2">
+                    <span className="text-green-600 font-bold">✓</span>
+                    <code>image/jpeg</code> <span className="text-gray-500 dark:text-gray-400 text-sm">(includes .jpg)</span>
+                  </li>
+                  <li className="flex items-center gap-2">
+                    <span className="text-green-600 font-bold">✓</span>
+                    <code>application/pdf</code>
+                  </li>
+                </ul>
               </div>
-
-              <div className="bg-white dark:bg-gray-900 rounded-lg shadow-md overflow-hidden">
-                <div className="aspect-square bg-gray-50 dark:bg-gray-800 relative">
-                  <Image
-                    src="/sample.gif"
-                    alt="GIF format sample"
-                    fill
-                    className="object-contain"
-                    unoptimized
-                  />
-                </div>
-                <div className="p-4">
-                  <h3 className="font-medium">GIF Format</h3>
-                  <p className="text-sm text-gray-600 dark:text-gray-400">Supports animation and transparency</p>
-                </div>
+              <div>
+                <h3 className="text-lg font-medium mb-3">Not Supported</h3>
+                <ul className="space-y-2">
+                  <li className="flex items-center gap-2">
+                    <span className="text-red-600 font-bold">✗</span>
+                    <code>image/gif</code>
+                  </li>
+                  <li className="flex items-center gap-2">
+                    <span className="text-red-600 font-bold">✗</span>
+                    <code>image/webp</code>
+                  </li>
+                  <li className="flex items-center gap-2">
+                    <span className="text-red-600 font-bold">✗</span>
+                    <code>image/svg+xml</code>
+                  </li>
+                  <li className="flex items-center gap-2">
+                    <span className="text-red-600 font-bold">✗</span>
+                    <code>image/avif</code>
+                  </li>
+                </ul>
               </div>
-
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-4">
               <div className="bg-white dark:bg-gray-900 rounded-lg shadow-md overflow-hidden">
-                <div className="aspect-square bg-gray-50 dark:bg-gray-800 relative">
-                  <Image
-                    src="/NPG-NPG_2015_136.jpg"
-                    alt="JPEG format sample"
-                    fill
-                    className="object-contain"
-                  />
-                </div>
-                <div className="p-4">
-                  <h3 className="font-medium">JPEG Format</h3>
-                  <p className="text-sm text-gray-600 dark:text-gray-400">Standard lossy compression format</p>
-                </div>
-              </div>
-
-              <div className="bg-white dark:bg-gray-900 rounded-lg shadow-md overflow-hidden">
-                <div className="aspect-square bg-gray-50 dark:bg-gray-800 relative">
-                  <Image
+                <div className="aspect-square bg-gray-50 dark:bg-gray-800">
+                  <img
                     src="/sample.png"
                     alt="PNG format sample"
-                    fill
-                    className="object-contain"
+                    className="w-full h-full object-contain"
                   />
                 </div>
                 <div className="p-4">
-                  <h3 className="font-medium">PNG Format</h3>
+                  <h3 className="font-medium">PNG — Supported</h3>
                   <p className="text-sm text-gray-600 dark:text-gray-400">Lossless compression with transparency</p>
                 </div>
               </div>
-
               <div className="bg-white dark:bg-gray-900 rounded-lg shadow-md overflow-hidden">
-                <div className="aspect-square bg-gray-50 dark:bg-gray-800 relative">
-                  <Image
-                    src="/globe.svg"
-                    alt="SVG format sample"
-                    fill
-                    className="object-contain dark:invert"
+                <div className="aspect-square bg-gray-50 dark:bg-gray-800">
+                  <img
+                    src="/NPG-NPG_2015_136.jpg"
+                    alt="JPEG format sample"
+                    className="w-full h-full object-contain"
                   />
                 </div>
                 <div className="p-4">
-                  <h3 className="font-medium">SVG Format</h3>
-                  <p className="text-sm text-gray-600 dark:text-gray-400">Vector graphics, infinitely scalable</p>
-                </div>
-              </div>
-
-              <div className="bg-white dark:bg-gray-900 rounded-lg shadow-md overflow-hidden">
-                <div className="aspect-square bg-gray-50 dark:bg-gray-800 relative">
-                  <Image
-                    src="/sample.webp"
-                    alt="WebP format sample"
-                    fill
-                    className="object-contain"
-                  />
-                </div>
-                <div className="p-4">
-                  <h3 className="font-medium">WebP Format</h3>
-                  <p className="text-sm text-gray-600 dark:text-gray-400">Google format with superior compression</p>
+                  <h3 className="font-medium">JPEG — Supported</h3>
+                  <p className="text-sm text-gray-600 dark:text-gray-400">Standard lossy compression format</p>
                 </div>
               </div>
             </div>
+            {/* Source of truth: https://salesforce-internal.slack.com/archives/C09J418P6UR/p1771841806854089?thread_ts=1771516030.226759&cid=C09J418P6UR */}
+          </div>
+
+          {/* Supported HTML Patterns */}
+          <div>
+            <h2 className="text-2xl font-semibold mb-4">Supported HTML Patterns</h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+              <div>
+                <h3 className="text-lg font-medium mb-3">Supported</h3>
+                <ul className="space-y-2">
+                  <li className="flex items-center gap-2">
+                    <span className="text-green-600 font-bold">✓</span>
+                    Standard <code>&lt;img src=&quot;...&quot;&gt;</code> tags
+                  </li>
+                </ul>
+              </div>
+              <div>
+                <h3 className="text-lg font-medium mb-3">Not Supported</h3>
+                <ul className="space-y-2">
+                  <li className="flex items-center gap-2">
+                    <span className="text-red-600 font-bold">✗</span>
+                    <code>data-src</code> (lazy-loaded images)
+                  </li>
+                  <li className="flex items-center gap-2">
+                    <span className="text-red-600 font-bold">✗</span>
+                    <code>srcset</code> attributes
+                  </li>
+                  <li className="flex items-center gap-2">
+                    <span className="text-red-600 font-bold">✗</span>
+                    <code>&lt;picture&gt;</code> elements
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div className="bg-gray-50 dark:bg-gray-800 rounded-lg p-4 mb-4">
+              <p className="text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Supported pattern:</p>
+              <pre className="text-sm font-mono text-gray-800 dark:text-gray-200">{`<img src="/path/to/image.png" alt="Description" />`}</pre>
+            </div>
+            {/* Source of truth: https://salesforce-internal.slack.com/archives/C09J418P6UR/p1771841806854089?thread_ts=1771516030.226759&cid=C09J418P6UR */}
           </div>
           
           {/* Image carousel placeholder */}
