@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PDF Content – EK Source Mocks</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="theme.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <div></div>
+      <a href="index.html" class="home-btn">🏠 Home</a>
+      <button id="theme-toggle" class="theme-toggle">☾ Dark</button>
+    </div>
+  </header>
+
+  <div class="page">
+    <div class="container-wide">
+      <h1>PDF Content</h1>
+
+      <h2>PDF Document Viewer</h2>
+      <p>This page demonstrates how PDF content can be integrated into web applications. PDFs are commonly used for documents, reports, manuals, and other content that needs to maintain consistent formatting across different platforms.</p>
+
+      <div class="img-card" style="margin-bottom:2rem;">
+        <div class="pdf-toolbar">
+          <strong>pdf_for_demo.pdf</strong>
+          <div class="btn-row">
+            <a href="pdf_for_demo.pdf" download="pdf_for_demo.pdf" class="btn btn-blue">Download</a>
+            <button class="btn btn-gray" onclick="window.frames['pdf-frame'] && window.frames['pdf-frame'].print()">Print</button>
+          </div>
+        </div>
+        <iframe name="pdf-frame" src="pdf_for_demo.pdf" class="pdf-frame" title="PDF Document Viewer"></iframe>
+      </div>
+
+      <div class="grid-2" style="margin-bottom:2rem;">
+        <div class="img-card">
+          <div class="img-card-body">
+            <h3 style="margin-top:0;">PDF Features</h3>
+            <ul>
+              <li>Text search and highlighting</li>
+              <li>Zoom in/out functionality</li>
+              <li>Page navigation</li>
+              <li>Download and print options</li>
+              <li>Full-screen viewing</li>
+            </ul>
+          </div>
+        </div>
+        <div class="img-card">
+          <div class="img-card-body">
+            <h3 style="margin-top:0;">Implementation Options</h3>
+            <div style="border-left:4px solid #3b82f6; padding-left:1rem; margin-bottom:0.75rem;">
+              <strong>PDF.js</strong>
+              <p style="margin:0; font-size:0.85rem; color:var(--muted);">Mozilla's JavaScript PDF viewer</p>
+            </div>
+            <div style="border-left:4px solid #22c55e; padding-left:1rem; margin-bottom:0.75rem;">
+              <strong>React-PDF</strong>
+              <p style="margin:0; font-size:0.85rem; color:var(--muted);">React component for PDF rendering</p>
+            </div>
+            <div style="border-left:4px solid #a855f7; padding-left:1rem; margin-bottom:0.75rem;">
+              <strong>PDF-lib</strong>
+              <p style="margin:0; font-size:0.85rem; color:var(--muted);">Create and modify PDF documents</p>
+            </div>
+            <div style="border-left:4px solid #f97316; padding-left:1rem;">
+              <strong>Iframe Embed</strong>
+              <p style="margin:0; font-size:0.85rem; color:var(--muted);">Simple iframe with PDF source</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="img-card" style="margin-bottom:2rem;">
+        <div class="img-card-body">
+          <h3 style="margin-top:0;">Available Documents</h3>
+          <div style="display:flex; align-items:center; justify-content:space-between; padding:0.75rem; background:var(--code-bg); border-radius:0.5rem; margin-bottom:0.75rem;">
+            <div>
+              <strong>User Manual.pdf</strong>
+              <p style="margin:0; font-size:0.85rem; color:var(--muted);">2.4 MB • Last updated 2 days ago</p>
+            </div>
+            <a href="pdf_for_demo.pdf" class="btn btn-blue">View</a>
+          </div>
+          <div style="display:flex; align-items:center; justify-content:space-between; padding:0.75rem; background:var(--code-bg); border-radius:0.5rem; margin-bottom:0.75rem;">
+            <div>
+              <strong>Technical Specification.pdf</strong>
+              <p style="margin:0; font-size:0.85rem; color:var(--muted);">1.8 MB • Last updated 1 week ago</p>
+            </div>
+            <a href="pdf_for_demo.pdf" class="btn btn-blue">View</a>
+          </div>
+          <div style="display:flex; align-items:center; justify-content:space-between; padding:0.75rem; background:var(--code-bg); border-radius:0.5rem;">
+            <div>
+              <strong>API Documentation.pdf</strong>
+              <p style="margin:0; font-size:0.85rem; color:var(--muted);">3.2 MB • Last updated 3 days ago</p>
+            </div>
+            <a href="pdf_for_demo.pdf" class="btn btn-blue">View</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

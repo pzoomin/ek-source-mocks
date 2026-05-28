@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Article 3: JavaScript Basics – EK Source Mocks</title>
+  <link rel="stylesheet" href="../style.css" />
+  <script src="../theme.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <div></div>
+      <a href="../index.html" class="home-btn">🏠 Home</a>
+      <button id="theme-toggle" class="theme-toggle">☾ Dark</button>
+    </div>
+  </header>
+
+  <div class="page">
+    <div class="container">
+      <h1 style="border-bottom:4px solid #22c55e; padding-bottom:0.5rem;">Article 3: JavaScript Basics</h1>
+
+      <div class="article-nav">
+        <strong>Navigate to other articles:</strong>
+        <div class="article-nav-links">
+          <a href="article-1.html" class="btn-green-article">Article 1: Web Development Intro</a>
+          <a href="article-2.html" class="btn-green-article">Article 2: CSS Fundamentals</a>
+        </div>
+      </div>
+
+      <h2>What is JavaScript?</h2>
+      <p>JavaScript is a high-level, interpreted programming language that is one of the core technologies of the World Wide Web. It enables interactive web pages and is an essential part of web applications.</p>
+
+      <div class="callout callout-yellow">
+        <strong>Note:</strong> Despite its name, JavaScript is not related to Java. The name was chosen for marketing reasons when JavaScript was first released.
+      </div>
+
+      <h2>JavaScript Variables</h2>
+      <p>Variables in JavaScript can be declared using three keywords:</p>
+      <pre><code>// Using var (function-scoped, can be redeclared)
+var name = "John";
+
+// Using let (block-scoped, cannot be redeclared)
+let age = 25;
+
+// Using const (block-scoped, cannot be reassigned)
+const PI = 3.14159;</code></pre>
+
+      <h2>Data Types</h2>
+      <p>JavaScript has several primitive data types:</p>
+      <ul>
+        <li><strong>String:</strong> Text data (e.g., "Hello World")</li>
+        <li><strong>Number:</strong> Numeric data (e.g., 42, 3.14)</li>
+        <li><strong>Boolean:</strong> True or false values</li>
+        <li><strong>Undefined:</strong> Variable declared but not assigned</li>
+        <li><strong>Null:</strong> Intentional absence of value</li>
+        <li><strong>Symbol:</strong> Unique identifier (ES6+)</li>
+      </ul>
+
+      <h2>Functions</h2>
+      <p>Functions are reusable blocks of code. Here are different ways to create functions:</p>
+      <pre><code>// Function declaration
+function greet(name) {
+  return "Hello, " + name + "!";
+}
+
+// Function expression
+const greetArrow = (name) => {
+  return `Hello, ${name}!`;
+};
+
+// Arrow function (shorthand)
+const greetShort = name => `Hello, ${name}!`;</code></pre>
+
+      <h2>DOM Manipulation</h2>
+      <p>JavaScript can interact with HTML elements through the Document Object Model (DOM):</p>
+      <pre><code>// Select elements
+const element = document.getElementById('myId');
+const elements = document.querySelectorAll('.myClass');
+
+// Modify content
+element.textContent = "New text";
+element.innerHTML = "&lt;strong&gt;Bold text&lt;/strong&gt;";
+
+// Add event listeners
+element.addEventListener('click', function() {
+  alert('Button clicked!');
+});</code></pre>
+
+      <h2>Modern JavaScript Features</h2>
+      <p>ES6+ introduced many useful features:</p>
+      <ul>
+        <li><strong>Template Literals:</strong> String interpolation with backticks</li>
+        <li><strong>Destructuring:</strong> Extract values from objects/arrays</li>
+        <li><strong>Spread Operator:</strong> Expand arrays/objects</li>
+        <li><strong>Promises:</strong> Handle asynchronous operations</li>
+        <li><strong>Modules:</strong> Organize code into reusable pieces</li>
+      </ul>
+
+      <h2>Best Practices</h2>
+      <p>When writing JavaScript, follow these guidelines:</p>
+      <ol>
+        <li>Use meaningful variable and function names</li>
+        <li>Keep functions small and focused</li>
+        <li>Handle errors appropriately</li>
+        <li>Use modern ES6+ features when possible</li>
+        <li>Write clean, readable code</li>
+      </ol>
+
+      <div class="article-nav">
+        <strong>Continue reading:</strong>
+        <div class="article-nav-links">
+          <a href="article-2.html" class="btn-green-article">← Previous: CSS Fundamentals</a>
+          <a href="article-1.html" class="btn-green-article">Back to: Web Development Intro</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

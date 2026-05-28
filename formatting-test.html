@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formatting &amp; Components Test – EK Source Mocks</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="theme.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <div></div>
+      <a href="index.html" class="home-btn">🏠 Home</a>
+      <button id="theme-toggle" class="theme-toggle">☾ Dark</button>
+    </div>
+  </header>
+
+  <div class="page">
+    <div class="container">
+      <h1 style="font-weight:400;">Formatting &amp; Components Test Page</h1>
+      <p style="color:var(--muted);">This page is used to validate headings, media, tables, and code blocks.</p>
+
+      <!-- Headings -->
+      <section style="margin-bottom:2.5rem;">
+        <h2 style="font-weight:400;">Headings</h2>
+        <p style="font-size:0.85rem; color:var(--muted);">All headings intentionally use regular font weight (no bold).</p>
+        <h1 style="font-weight:400;">H1: Page Title Example</h1>
+        <h2 style="font-weight:400;">H2: Section Title Example</h2>
+        <h3 style="font-weight:400;">H3: Subsection Title Example</h3>
+        <h4 style="font-weight:400;">H4: Sub-heading Example</h4>
+        <h5 style="font-weight:400;">H5: Minor Heading Example</h5>
+        <h6 style="font-weight:400; text-transform:uppercase; letter-spacing:0.05em;">H6: Label Heading Example</h6>
+      </section>
+
+      <!-- Media -->
+      <section style="margin-bottom:2.5rem;">
+        <h2 style="font-weight:400;">Media</h2>
+
+        <div class="media-section">
+          <h3 style="font-weight:400;">Valid Image (full width)</h3>
+          <p class="media-label">Image should expand to the full width of the text container while preserving aspect ratio.</p>
+          <img
+            src="NPG-NPG_2015_136.jpg"
+            alt="Valid test image"
+            style="width:100%; height:auto; border-radius:0.375rem; border:1px solid var(--border); object-fit:cover;"
+          />
+        </div>
+
+        <div class="media-section">
+          <h3 style="font-weight:400;">Broken Image Placeholder (smaller)</h3>
+          <p class="media-label">This uses an invalid source to trigger the broken state; the fallback/placeholder should render smaller than full width per design.</p>
+          <div style="display:inline-block; max-width:20rem;">
+            <img
+              src="this-image-does-not-exist.jpg"
+              alt="Broken image test"
+              style="width:100%; height:auto; border-radius:0.375rem; border:1px dashed var(--border); background:var(--code-bg); object-fit:contain;"
+            />
+          </div>
+        </div>
+
+        <div class="media-section">
+          <h3 style="font-weight:400;">Valid Video (full width)</h3>
+          <p class="media-label">The video element should take the full width of the text container.</p>
+          <video
+            style="width:100%; border-radius:0.375rem; border:1px solid var(--border);"
+            controls
+          >
+            <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="media-section">
+          <h3 style="font-weight:400;">Broken Video Placeholder (smaller)</h3>
+          <p class="media-label">This uses an invalid source to simulate an error state. The placeholder container should be visually smaller than a standard full-width media element.</p>
+          <div style="display:inline-block; max-width:20rem; border-radius:0.375rem; border:1px dashed var(--border); background:var(--code-bg); padding:1rem; text-align:center; font-size:0.75rem; color:var(--muted);">
+            <video style="width:100%; height:8rem; background:var(--code-bg);" controls>
+              <source src="https://example.com/non-existent-video.mp4" />
+            </video>
+            <div style="margin-top:0.5rem;">Video unavailable – fallback placeholder</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tables -->
+      <section style="margin-bottom:2.5rem;">
+        <h2 style="font-weight:400;">Tables</h2>
+        <p style="font-size:0.85rem; color:var(--muted);">The table below is wider than the text container to validate horizontal scrolling and top-aligned cell content.</p>
+
+        <div class="table-scroll">
+          <table class="table-wide">
+            <thead>
+              <tr>
+                <th>Column A</th>
+                <th>Column B</th>
+                <th>Column C (Very Long Header Title To Force Overflow)</th>
+                <th>Column D</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Short text</td>
+                <td>Multi-line content to test top alignment within the table cell.<br>Second line of text.</td>
+                <td>Long content that may wrap and cause the row height to grow.</td>
+                <td>123</td>
+              </tr>
+              <tr>
+                <td>Row 2, A</td>
+                <td>Row 2, B</td>
+                <td>Row 2, C</td>
+                <td>Row 2, D</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="table-scroll" style="margin-top:1.5rem;">
+          <table class="table-xwide">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Description</th>
+                <th style="text-align:center;">Centered Bulleted List</th>
+                <th>Extra Column 1</th>
+                <th>Extra Column 2</th>
+                <th>Extra Column 3</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td style="padding:1.5rem 0.75rem;">001</td>
+                <td style="padding:1.5rem 0.75rem;">Very Wide Row</td>
+                <td style="padding:1.5rem 0.75rem;">This row is intentionally wide to test scrolling behavior and alignment of complex cell content within an SLDS-style table.</td>
+                <td style="padding:1.5rem 0.75rem; text-align:center;">
+                  <ul style="display:inline-block; text-align:left; margin:0;">
+                    <li>First centered bullet item</li>
+                    <li>Second centered bullet item</li>
+                    <li>Third centered bullet item</li>
+                  </ul>
+                </td>
+                <td style="padding:1.5rem 0.75rem;">Extra content 1</td>
+                <td style="padding:1.5rem 0.75rem;">Extra content 2</td>
+                <td style="padding:1.5rem 0.75rem;">
+                  <ul>
+                    <li>Detail item 1 for this very long bulleted list.</li>
+                    <li>Detail item 2 describing additional properties.</li>
+                    <li>Detail item 3 with further configuration notes.</li>
+                    <li>Detail item 4 to increase overall row height.</li>
+                    <li>Detail item 5 continuing the long description.</li>
+                    <li>Detail item 6 with more explanation text.</li>
+                    <li>Detail item 7 to keep stretching the table cell.</li>
+                    <li>Detail item 8 providing extra contextual info.</li>
+                    <li>Detail item 9 with another example bullet.</li>
+                    <li>Detail item 10 extending the list further.</li>
+                    <li>Detail item 11 focusing on layout behavior.</li>
+                    <li>Detail item 12 helping make the table tall.</li>
+                    <li>Detail item 13 used for scroll testing.</li>
+                    <li>Detail item 14 to visually emphasize height.</li>
+                    <li>Detail item 15 with even more placeholder text.</li>
+                    <li>Detail item 16 for additional vertical space.</li>
+                    <li>Detail item 17 in the extremely long list.</li>
+                    <li>Detail item 18 contributing to overall height.</li>
+                    <li>Detail item 19 verifying wrapping behavior.</li>
+                    <li>Detail item 20 ensuring this column is very tall.</li>
+                  </ul>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Code Blocks -->
+      <section style="margin-bottom:2.5rem;">
+        <h2 style="font-weight:400;">Code Blocks</h2>
+        <p style="font-size:0.85rem; color:var(--muted);">Code blocks below should span the full width of the text container and use the monospace font family.</p>
+
+        <pre><code>// Example JavaScript function
+function greet(name) {
+  console.log(`Hello, ${name}!`);
+}
+
+greet("World");</code></pre>
+
+        <pre><code># Example Python snippet
+def add(a, b):
+    return a + b
+
+result = add(2, 3)
+print("Result:", result)</code></pre>
+      </section>
+    </div>
+  </div>
+</body>
+</html>

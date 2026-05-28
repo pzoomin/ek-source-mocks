@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Article 2: CSS Fundamentals – EK Source Mocks</title>
+  <link rel="stylesheet" href="../style.css" />
+  <script src="../theme.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <div></div>
+      <a href="../index.html" class="home-btn">🏠 Home</a>
+      <button id="theme-toggle" class="theme-toggle">☾ Dark</button>
+    </div>
+  </header>
+
+  <div class="page">
+    <div class="container">
+      <h1 style="border-bottom:4px solid #ef4444; padding-bottom:0.5rem;">Article 2: CSS Fundamentals</h1>
+
+      <div class="article-nav">
+        <strong>Navigate to other articles:</strong>
+        <div class="article-nav-links">
+          <a href="article-1.html" class="btn-red-article">Article 1: Web Development Intro</a>
+          <a href="article-3.html" class="btn-red-article">Article 3: JavaScript Basics</a>
+        </div>
+      </div>
+
+      <h2>What is CSS?</h2>
+      <p>Cascading Style Sheets (CSS) is a stylesheet language used to describe the presentation of a document written in HTML. CSS describes how elements should be rendered on screen, on paper, in speech, or on other media.</p>
+
+      <h2>CSS Syntax</h2>
+      <p>CSS consists of selectors and declaration blocks. Here's the basic syntax:</p>
+      <pre><code>selector {
+  property: value;
+  property: value;
+}</code></pre>
+
+      <h2>Types of CSS Selectors</h2>
+      <p>CSS offers various ways to select elements:</p>
+      <ul>
+        <li><strong>Element Selector:</strong> Selects elements by their tag name (e.g., <code>p</code>, <code>h1</code>)</li>
+        <li><strong>Class Selector:</strong> Selects elements with a specific class (e.g., <code>.my-class</code>)</li>
+        <li><strong>ID Selector:</strong> Selects elements with a specific ID (e.g., <code>#my-id</code>)</li>
+        <li><strong>Attribute Selector:</strong> Selects elements based on attributes (e.g., <code>[type="text"]</code>)</li>
+      </ul>
+
+      <h2>Common CSS Properties</h2>
+      <p>Here are some essential CSS properties every developer should know:</p>
+      <pre><code>/* Text styling */
+color: #333;
+font-size: 16px;
+font-family: Arial, sans-serif;
+text-align: center;
+
+/* Box model */
+width: 300px;
+height: 200px;
+margin: 10px;
+padding: 15px;
+border: 1px solid #ccc;
+
+/* Layout */
+display: block;
+position: relative;
+float: left;</code></pre>
+
+      <h2>CSS Box Model</h2>
+      <p>The CSS box model describes how elements are rendered. Each element is considered a box with four areas:</p>
+      <ol>
+        <li><strong>Content:</strong> The actual content of the element</li>
+        <li><strong>Padding:</strong> Space between content and border</li>
+        <li><strong>Border:</strong> A line around the padding</li>
+        <li><strong>Margin:</strong> Space outside the border</li>
+      </ol>
+
+      <h2>Responsive Design</h2>
+      <p>Modern CSS includes features for responsive design, allowing websites to adapt to different screen sizes. Media queries are essential for this:</p>
+      <pre><code>@media (max-width: 768px) {
+  .container {
+    width: 100%;
+    padding: 10px;
+  }
+}</code></pre>
+
+      <div class="article-nav">
+        <strong>Continue reading:</strong>
+        <div class="article-nav-links">
+          <a href="article-1.html" class="btn-red-article">← Previous: Web Development Intro</a>
+          <a href="article-3.html" class="btn-red-article">Next: JavaScript Basics →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

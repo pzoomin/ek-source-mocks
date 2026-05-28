@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Internal/Anchor Links – EK Source Mocks</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="theme.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <div></div>
+      <a href="index.html" class="home-btn">🏠 Home</a>
+      <button id="theme-toggle" class="theme-toggle">☾ Dark</button>
+    </div>
+  </header>
+
+  <div class="page">
+    <div class="container">
+      <h1>Internal/Anchor Links</h1>
+
+      <h2 id="navigation-menu">Navigation Menu</h2>
+      <p>Click on any of the links below to jump to different sections on this page:</p>
+
+      <nav>
+        <ul class="toc">
+          <li><a href="#introduction">Introduction</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#getting-started">Getting Started</a></li>
+          <li><a href="#examples">Examples</a></li>
+          <li><a href="#advanced-topics">Advanced Topics</a></li>
+          <li><a href="#conclusion">Conclusion</a></li>
+        </ul>
+      </nav>
+
+      <section id="introduction" class="scroll-section">
+        <h2>Introduction</h2>
+        <p>Anchor links (also known as internal links or fragment links) allow you to navigate to specific sections within the same page. They use the hash symbol (#) followed by an element's ID to create a direct link to that section.</p>
+        <p>When clicked, anchor links smoothly scroll to the target section, making it easy to navigate long documents and provide better user experience.</p>
+        <a href="#navigation-menu" class="back-link">↑ Back to Navigation Menu</a>
+      </section>
+
+      <section id="features" class="scroll-section">
+        <h2>Features</h2>
+        <p>Anchor links provide several useful features for web navigation:</p>
+        <ul>
+          <li>Quick navigation to specific content sections</li>
+          <li>Better organization of long-form content</li>
+          <li>Shareable links to specific page sections</li>
+          <li>Smooth scrolling behavior (with CSS support)</li>
+          <li>Improved accessibility for screen readers</li>
+        </ul>
+        <a href="#navigation-menu" class="back-link">↑ Back to Navigation Menu</a>
+      </section>
+
+      <section id="getting-started" class="scroll-section">
+        <h2>Getting Started</h2>
+        <p>To create an anchor link, you need two things:</p>
+        <ol>
+          <li>An element with an <code>id</code> attribute</li>
+          <li>A link with an <code>href</code> pointing to that ID (using #)</li>
+        </ol>
+        <h3>Example Code</h3>
+        <pre><code>&lt;!-- Target element --&gt;
+&lt;section id="my-section"&gt;
+  &lt;h2&gt;My Section&lt;/h2&gt;
+&lt;/section&gt;
+
+&lt;!-- Anchor link --&gt;
+&lt;a href="#my-section"&gt;Jump to My Section&lt;/a&gt;</code></pre>
+        <a href="#navigation-menu" class="back-link">↑ Back to Navigation Menu</a>
+      </section>
+
+      <section id="examples" class="scroll-section">
+        <h2>Examples</h2>
+        <p>Here are some common use cases for anchor links:</p>
+        <div style="display:flex; flex-direction:column; gap:1rem; margin-top:1rem;">
+          <div class="callout callout-blue">
+            <h3 style="margin-top:0;">Table of Contents</h3>
+            <p style="margin:0; font-size:0.9rem;">Create a clickable table of contents at the top of long articles that links to each major section.</p>
+          </div>
+          <div class="callout callout-green">
+            <h3 style="margin-top:0;">FAQ Sections</h3>
+            <p style="margin:0; font-size:0.9rem;">Link directly to specific questions and answers in a frequently asked questions page.</p>
+          </div>
+          <div class="callout callout-purple">
+            <h3 style="margin-top:0;">Documentation</h3>
+            <p style="margin:0; font-size:0.9rem;">Help users quickly jump to relevant sections in technical documentation or API references.</p>
+          </div>
+        </div>
+        <a href="#navigation-menu" class="back-link">↑ Back to Navigation Menu</a>
+      </section>
+
+      <section id="advanced-topics" class="scroll-section">
+        <h2>Advanced Topics</h2>
+        <p>For more advanced implementations, you can:</p>
+        <ul>
+          <li>Use <code>scroll-margin-top</code> CSS to add offset for fixed headers</li>
+          <li>Implement smooth scrolling with CSS <code>scroll-behavior: smooth</code></li>
+          <li>Add JavaScript event handlers to track which section is currently visible</li>
+          <li>Create "back to top" buttons using anchor links to the page root</li>
+        </ul>
+        <div class="callout callout-yellow" style="margin-top:1rem;">
+          <strong>Tip:</strong> This page uses <code>scroll-margin-top</code> on each section to account for the fixed navigation header.
+        </div>
+        <a href="#navigation-menu" class="back-link">↑ Back to Navigation Menu</a>
+      </section>
+
+      <section id="conclusion" class="scroll-section">
+        <h2>Conclusion</h2>
+        <p>Anchor links are a simple yet powerful way to improve navigation within your web pages. They enhance user experience by allowing quick access to specific content, especially in long-form articles and documentation.</p>
+        <p>Remember to:</p>
+        <ul>
+          <li>Use descriptive IDs for your anchor targets</li>
+          <li>Make anchor link text clear and descriptive</li>
+          <li>Consider adding visual indicators for smooth scrolling</li>
+          <li>Test anchor links across different browsers</li>
+        </ul>
+        <a href="#navigation-menu" class="back-link">↑ Back to Navigation Menu</a>
+      </section>
+    </div>
+  </div>
+</body>
+</html>

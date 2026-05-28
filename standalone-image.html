@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stand-alone Images – EK Source Mocks</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="theme.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <div></div>
+      <a href="index.html" class="home-btn">🏠 Home</a>
+      <button id="theme-toggle" class="theme-toggle">☾ Dark</button>
+    </div>
+  </header>
+
+  <div class="page">
+    <div class="container-wide">
+      <h1 style="text-align:center;">Stand-alone Images</h1>
+      <p style="text-align:center; color:var(--muted); max-width:40rem; margin: 0 auto 3rem;">
+        This page demonstrates how different image formats and HTML patterns behave in the EK Rendering pipeline.
+        Images are grouped by whether both their format and HTML pattern are supported.
+      </p>
+
+      <!-- Section 1: Supported format + supported attributes -->
+      <!-- Source of truth: https://salesforce-internal.slack.com/archives/C09J418P6UR/p1771841806854089?thread_ts=1771516030.226759&cid=C09J418P6UR -->
+      <section style="margin-bottom:4rem;">
+        <div class="section-heading">
+          <span class="dot dot-green"></span>
+          <h2 style="margin:0;">Section 1: Supported format &amp; supported attributes</h2>
+        </div>
+        <p style="color:var(--muted); margin-left:1.5rem; margin-bottom:1.5rem;">
+          These images will be extracted by the pipeline. Format is <code>image/png</code> or
+          <code>image/jpeg</code>, and the tag uses a plain <code>src</code> attribute.
+        </p>
+        <div class="grid-2">
+
+          <!-- PNG + src -->
+          <div class="img-card">
+            <div class="aspect-video">
+              <img src="sample.png" alt="Sample PNG image" style="max-width:100%; max-height:100%; object-fit:contain;" />
+            </div>
+            <div class="img-card-body">
+              <div class="img-card-tags">
+                <span class="tag tag-green">image/png</span>
+                <span class="tag tag-green">src</span>
+              </div>
+              <pre style="margin:0;"><code>&lt;img src="/sample.png" alt="Sample PNG image" /&gt;</code></pre>
+            </div>
+          </div>
+
+          <!-- JPEG + src -->
+          <div class="img-card">
+            <div class="aspect-video">
+              <img src="NPG-NPG_2015_136.jpg" alt="Portrait JPEG image" style="max-width:100%; max-height:100%; object-fit:contain;" />
+            </div>
+            <div class="img-card-body">
+              <div class="img-card-tags">
+                <span class="tag tag-green">image/jpeg</span>
+                <span class="tag tag-green">src</span>
+              </div>
+              <pre style="margin:0;"><code>&lt;img src="/NPG-NPG_2015_136.jpg" alt="Portrait JPEG image" /&gt;</code></pre>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Section 2: Supported format + unsupported attributes -->
+      <!-- Source of truth: https://salesforce-internal.slack.com/archives/C09J418P6UR/p1771841806854089?thread_ts=1771516030.226759&cid=C09J418P6UR -->
+      <section style="margin-bottom:4rem;">
+        <div class="section-heading">
+          <span class="dot dot-amber"></span>
+          <h2 style="margin:0;">Section 2: Supported format, unsupported attributes</h2>
+        </div>
+        <p style="color:var(--muted); margin-left:1.5rem; margin-bottom:1.5rem;">
+          These images use supported formats (<code>image/png</code> or <code>image/jpeg</code>) but unsupported
+          HTML patterns. The pipeline will not extract them.
+        </p>
+        <div class="grid-3">
+
+          <!-- JPEG + srcset -->
+          <div class="img-card">
+            <div class="aspect-video">
+              <img
+                src="NPG-NPG_2015_136.jpg"
+                srcset="NPG-NPG_2015_136.jpg 1x, NPG-NPG_2015_136.jpg 2x"
+                alt="Portrait JPEG with srcset"
+                style="max-width:100%; max-height:100%; object-fit:contain;"
+              />
+            </div>
+            <div class="img-card-body">
+              <div class="img-card-tags">
+                <span class="tag tag-green">image/jpeg</span>
+                <span class="tag tag-amber">srcset ✗</span>
+              </div>
+              <pre style="margin:0;"><code>&lt;img src="/portrait.jpg"
+  srcset="/portrait.jpg 1x,
+          /portrait@2x.jpg 2x"
+  alt="..." /&gt;</code></pre>
+            </div>
+          </div>
+
+          <!-- PNG + data-src (lazy-load pattern) -->
+          <div class="img-card">
+            <div class="aspect-video" style="flex-direction:column;">
+              <p style="font-size:0.75rem; text-align:center; color:var(--muted); margin:0;">
+                Not rendered<br />(no <code>src</code> attribute)
+              </p>
+            </div>
+            <!-- Lazy-load pattern — not rendered by browser but present in DOM -->
+            <img data-src="sample.png" alt="Lazy-loaded PNG" />
+            <div class="img-card-body">
+              <div class="img-card-tags">
+                <span class="tag tag-green">image/png</span>
+                <span class="tag tag-amber">data-src ✗</span>
+              </div>
+              <pre style="margin:0;"><code>&lt;img data-src="/sample.png"
+  alt="Lazy-loaded PNG" /&gt;</code></pre>
+            </div>
+          </div>
+
+          <!-- JPEG inside <picture> -->
+          <div class="img-card">
+            <div class="aspect-video">
+              <picture>
+                <source srcset="NPG-NPG_2015_136.jpg" type="image/jpeg" />
+                <img src="NPG-NPG_2015_136.jpg" alt="Portrait JPEG in picture element" style="max-width:100%; max-height:100%; object-fit:contain;" />
+              </picture>
+            </div>
+            <div class="img-card-body">
+              <div class="img-card-tags">
+                <span class="tag tag-green">image/jpeg</span>
+                <span class="tag tag-amber">&lt;picture&gt; ✗</span>
+              </div>
+              <pre style="margin:0;"><code>&lt;picture&gt;
+  &lt;source srcset="/portrait.jpg"
+    type="image/jpeg" /&gt;
+  &lt;img src="/portrait.jpg"
+    alt="..." /&gt;
+&lt;/picture&gt;</code></pre>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Section 3: Unsupported formats -->
+      <!-- Source of truth: https://salesforce-internal.slack.com/archives/C09J418P6UR/p1771841806854089?thread_ts=1771516030.226759&cid=C09J418P6UR -->
+      <section style="margin-bottom:4rem;">
+        <div class="section-heading">
+          <span class="dot dot-red"></span>
+          <h2 style="margin:0;">Section 3: Unsupported formats</h2>
+        </div>
+        <p style="color:var(--muted); margin-left:1.5rem; margin-bottom:1.5rem;">
+          These images use formats not supported by the pipeline. They will not be extracted regardless of the HTML pattern used.
+        </p>
+        <div class="grid-4">
+
+          <!-- GIF -->
+          <div class="img-card">
+            <div class="aspect-square">
+              <img src="sample.gif" alt="Sample GIF image" style="max-width:100%; max-height:100%; object-fit:contain;" />
+            </div>
+            <div class="img-card-body">
+              <div class="img-card-tags">
+                <span class="tag tag-red">image/gif ✗</span>
+                <span class="tag tag-green">src</span>
+              </div>
+              <pre style="margin:0;"><code>&lt;img src="/sample.gif" alt="..." /&gt;</code></pre>
+            </div>
+          </div>
+
+          <!-- WebP -->
+          <div class="img-card">
+            <div class="aspect-square">
+              <img src="sample.webp" alt="Sample WebP image" style="max-width:100%; max-height:100%; object-fit:contain;" />
+            </div>
+            <div class="img-card-body">
+              <div class="img-card-tags">
+                <span class="tag tag-red">image/webp ✗</span>
+                <span class="tag tag-green">src</span>
+              </div>
+              <pre style="margin:0;"><code>&lt;img src="/sample.webp" alt="..." /&gt;</code></pre>
+            </div>
+          </div>
+
+          <!-- SVG -->
+          <div class="img-card">
+            <div class="aspect-square">
+              <img src="globe.svg" alt="Sample SVG image" style="max-width:100%; max-height:100%; object-fit:contain;" />
+            </div>
+            <div class="img-card-body">
+              <div class="img-card-tags">
+                <span class="tag tag-red">image/svg+xml ✗</span>
+                <span class="tag tag-green">src</span>
+              </div>
+              <pre style="margin:0;"><code>&lt;img src="/globe.svg" alt="..." /&gt;</code></pre>
+            </div>
+          </div>
+
+          <!-- AVIF -->
+          <div class="img-card">
+            <div class="aspect-square">
+              <img src="sample.avif" alt="Sample AVIF image" style="max-width:100%; max-height:100%; object-fit:contain;" />
+            </div>
+            <div class="img-card-body">
+              <div class="img-card-tags">
+                <span class="tag tag-red">image/avif ✗</span>
+                <span class="tag tag-green">src</span>
+              </div>
+              <pre style="margin:0;"><code>&lt;img src="/sample.avif" alt="..." /&gt;</code></pre>
+            </div>
+          </div>
+
+        </div>
+      </section>
+    </div>
+  </div>
+</body>
+</html>
