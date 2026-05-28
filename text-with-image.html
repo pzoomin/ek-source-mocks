@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Text with Embedded Image – EK Source Mocks</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="theme.js"></script>
+  <style>
+    .text-image-row { display: flex; flex-direction: column; gap: 1.5rem; margin-bottom: 2rem; }
+    @media (min-width: 640px) {
+      .text-image-row { flex-direction: row; }
+      .text-image-row .img-col { width: 33%; flex-shrink: 0; }
+      .text-image-row .text-col { flex: 1; }
+    }
+    .caption { text-align: center; font-size: 0.85rem; color: var(--muted); font-style: italic; }
+    .image-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+    .gallery-item { text-align: center; }
+    .gallery-item p { font-size: 0.85rem; margin: 0.25rem 0 0; }
+    .overlay-box { background: var(--code-bg); padding: 2rem; border-radius: 0.5rem; margin-bottom: 2rem; }
+    .overlay-box h4 { margin-top: 0; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <div></div>
+      <a href="index.html" class="home-btn">🏠 Home</a>
+      <button id="theme-toggle" class="theme-toggle">☾ Dark</button>
+    </div>
+  </header>
+
+  <div class="page">
+    <div class="container">
+      <h1>Text with Embedded Image</h1>
+
+      <h2>Combining Text and Images</h2>
+      <p>This page demonstrates how text content can be enhanced with embedded images. Images help illustrate concepts, provide visual context, and make content more engaging.</p>
+
+      <h3>Image with Text Wrapping</h3>
+      <div class="text-image-row">
+        <div class="img-col">
+          <img src="NPG-NPG_2015_136.jpg" alt="Portrait JPEG image" />
+        </div>
+        <div class="text-col">
+          <p>Here we have an image alongside descriptive text. The image is positioned to the left of the text content, creating a nice visual balance. This layout works well for showcasing photographs, diagrams, or illustrations that complement the written content.</p>
+          <p>The responsive design ensures that on smaller screens, the image stacks above the text for better mobile viewing experience.</p>
+        </div>
+      </div>
+
+      <h3>Centered Image with Caption</h3>
+      <div style="text-align:center; margin-bottom:2rem;">
+        <img src="sample.png" alt="Sample PNG image" style="max-width:300px; margin: 0 auto 0.5rem;" />
+        <p class="caption">A sample PNG image centered with a caption below it.</p>
+      </div>
+
+      <h3>Image Gallery Style</h3>
+      <p>Sometimes you want to display multiple images in a grid layout. This creates a visual gallery effect that's perfect for showcasing multiple related images or creating visual breaks in long text content.</p>
+
+      <div class="image-gallery">
+        <div class="gallery-item">
+          <img src="NPG-NPG_2015_136.jpg" alt="Portrait photo 1" />
+          <p>Portrait 1</p>
+        </div>
+        <div class="gallery-item">
+          <img src="FS-F1898.110_002.jpg" alt="Portrait photo 2" />
+          <p>Portrait 2</p>
+        </div>
+        <div class="gallery-item">
+          <img src="NMAH-AHB2015q011615.jpg" alt="Portrait photo 3" />
+          <p>Portrait 3</p>
+        </div>
+        <div class="gallery-item">
+          <img src="SAAM-1967.6.4_2.jpg" alt="Portrait photo 4" />
+          <p>Portrait 4</p>
+        </div>
+      </div>
+
+      <h3>Text with Background Area</h3>
+      <div class="overlay-box">
+        <h4>Overlay Text</h4>
+        <p>This text is positioned over a background area. In a real implementation, you might use a background image with proper contrast and readability considerations. The key is ensuring text remains legible over any background.</p>
+      </div>
+
+      <h3>Best Practices</h3>
+      <ul>
+        <li><strong>Alt text:</strong> Always provide meaningful alt text for accessibility</li>
+        <li><strong>Responsive sizing:</strong> Use responsive images that work on all devices</li>
+        <li><strong>Loading optimization:</strong> Consider lazy loading for images below the fold</li>
+        <li><strong>File formats:</strong> Use supported formats: PNG or JPEG/JPG for images, PDF for documents</li>
+        <li><strong>Compression:</strong> Optimize images for web delivery</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

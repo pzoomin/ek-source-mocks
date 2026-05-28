@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dynamic Content – EK Source Mocks</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="theme.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <div></div>
+      <a href="index.html" class="home-btn">🏠 Home</a>
+      <button id="theme-toggle" class="theme-toggle">☾ Dark</button>
+    </div>
+  </header>
+
+  <div class="page">
+    <div class="container">
+      <p class="breadcrumb"><a href="index.html">Home</a> / Dynamic content</p>
+
+      <h1 id="dyn-title"></h1>
+      <p id="dyn-generated" style="font-size:0.85rem; color:var(--muted); margin-bottom:2rem;"></p>
+
+      <div id="dyn-paragraphs" style="margin-bottom:2rem;"></div>
+
+      <div class="stat-grid" id="dyn-stats"></div>
+
+      <h2>Random list</h2>
+      <ul id="dyn-list" style="margin-bottom:2rem;"></ul>
+
+      <p style="font-size:0.85rem; color:var(--muted);">
+        This page generates new content on every load — new title, paragraphs, list, and stats each time.
+        Useful for testing caching and refresh behavior.
+      </p>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var ADJECTIVES = ["Swift","Curious","Bold","Quiet","Vivid","Gentle","Fierce","Calm","Bright","Mysterious"];
+      var NOUNS      = ["Horizon","Moment","Echo","Canvas","Journey","Whisper","Pulse","Reflection","Spark","Silence"];
+      var STARTERS   = ["The system recorded","Analysis suggests","Recent data indicates","Observations show","Measurements reveal","The sample contained","Results point to","Evidence supports"];
+      var UNITS      = ["units","samples","readings","points"];
+
+      function pick(arr) { return arr[Math.floor(Math.random() * arr.length)]; }
+      function randInt(min, max) { return Math.floor(Math.random() * (max - min + 1)) + min; }
+
+      var title = pick(ADJECTIVES) + " " + pick(NOUNS);
+      document.getElementById("dyn-title").textContent = title;
+      document.getElementById("dyn-generated").textContent =
+        "Generated at " + new Date().toISOString() + ". Reload the page to see new content.";
+
+      var parasEl = document.getElementById("dyn-paragraphs");
+      var paraCount = randInt(2, 5);
+      for (var i = 0; i < paraCount; i++) {
+        var words  = randInt(15, 40);
+        var value  = (randInt(100, 9999) / 100).toFixed(2);
+        var chunk  = pick(STARTERS) + " " + value + " " + pick(UNITS) + ". ";
+        var text   = chunk.repeat(Math.ceil(words / 8)).slice(0, words * 6);
+        var p = document.createElement("p");
+        p.textContent = text;
+        p.style.color = "var(--muted)";
+        p.style.lineHeight = "1.7";
+        parasEl.appendChild(p);
+      }
+
+      var statsEl = document.getElementById("dyn-stats");
+      var stats = [
+        { label: "Count", value: randInt(10, 999) },
+        { label: "Rate",  value: (Math.random() * 100).toFixed(1) },
+        { label: "Index", value: randInt(1, 100) }
+      ];
+      stats.forEach(function (s) {
+        var box = document.createElement("div");
+        box.className = "stat-box";
+        var val = document.createElement("div");
+        val.className = "stat-value";
+        val.textContent = s.value;
+        var lbl = document.createElement("div");
+        lbl.className = "stat-label";
+        lbl.textContent = s.label;
+        box.appendChild(val);
+        box.appendChild(lbl);
+        statsEl.appendChild(box);
+      });
+
+      var listEl = document.getElementById("dyn-list");
+      var listLen = randInt(3, 7);
+      for (var j = 0; j < listLen; j++) {
+        var li = document.createElement("li");
+        li.textContent = "Item " + (j + 1) + ": " + randInt(1, 1000);
+        listEl.appendChild(li);
+      }
+    })();
+  </script>
+</body>
+</html>
